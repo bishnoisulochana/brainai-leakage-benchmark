@@ -3,14 +3,12 @@
   "upload_type": "software",
   "description": "Code, partition files with MD5 and 256-bit difference hashes, audit summaries, saved test predictions and result tables for the study 'Beyond leakage control: internal and external evaluation of convolutional, transformer and state-space models for brain MRI and CT classification'. No image data are included.",
   "creators": [
-    {"name": "DEVI, SULOCHANA", "affiliation": "School of Technology Management and Engineering, SVKM’s NMIMS Navi Mumbai Campus", "orcid": "0000-0002-4850-9653"},
-    {"name": "DHAVALE, CHHAYA", "affiliation": "School of Technology Management and Engineering, SVKM’s NMIMS Navi Mumbai Campus", "orcid": "0000-0003-1325-554X"},
-     {"name": "BISHNOI, ARNAV", "affiliation": "Tata Consultancy Services Limited, Mumbai, Maharashtra, India"},
-     {"name": "RANI, SUMAN", "affiliation": "Department of Electronics and Communication Engineering, Galgotias University, Greater Noida", "orcid": "0009-0006-6840-7255"},
-     {"name": "SINGH, JAIBIR", "affiliation": "Department of Computer Science and Engineering, Galgotias University, Greater Noida", "orcid": "0009-0006-4231-0834"}
-   }
+    {"name": "Devi, Sulochana", "affiliation": "School of Technology Management and Engineering, SVKM's NMIMS Navi Mumbai Campus", "orcid": "0000-0002-4850-9653"},
+    {"name": "Dhavale, Chhaya", "affiliation": "School of Technology Management and Engineering, SVKM's NMIMS Navi Mumbai Campus", "orcid": "0000-0003-1325-554X"},
+    {"name": "Bishnoi, Arnav", "affiliation": "Tata Consultancy Services Limited, Mumbai, Maharashtra, India"},
+    {"name": "Rani, Suman", "affiliation": "Department of Electronics and Communication Engineering, Galgotias University, Greater Noida", "orcid": "0009-0006-6840-7255"},
+    {"name": "Singh, Jaibir", "affiliation": "Department of Computer Science and Engineering, Galgotias University, Greater Noida", "orcid": "0009-0006-4231-0834"}
   ],
-  "license": "MIT",
-  "keywords": ["data leakage", "brain MRI", "brain CT", "external validation", "state-space models", "benchmark"],
-  "version": "1.0.0"
+  "license": "mit",
+  "keywords": ["data leakage", "brain MRI", "brain CT", "external validation", "state-space models", "benchmark"]
 }
