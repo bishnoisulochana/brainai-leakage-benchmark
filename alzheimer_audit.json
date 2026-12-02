@@ -1,0 +1,55 @@
+{
+  "task": "alzheimer",
+  "files_read": 11519,
+  "unreadable": 0,
+  "folder_counts": {
+    "test/mild_impairment": 179,
+    "test/moderate_impairment": 12,
+    "test/no_impairment": 640,
+    "test/very_mild_impairment": 448,
+    "train/mild_impairment": 2560,
+    "train/moderate_impairment": 2560,
+    "train/no_impairment": 2560,
+    "train/very_mild_impairment": 2560
+  },
+  "classes": [
+    "mild_impairment",
+    "moderate_impairment",
+    "no_impairment",
+    "very_mild_impairment"
+  ],
+  "removed_label_conflict": 0,
+  "removed_exact_duplicates": 182,
+  "removed_dev_copies_of_test_images": 11,
+  "group_rule": "perceptual_hash",
+  "n_groups": 11193,
+  "largest_groups": [
+    8,
+    8,
+    5,
+    5,
+    5
+  ],
+  "filename_examples": [
+    "3 (5)",
+    "MildImpairment (1414)",
+    "NoImpairment (20)",
+    "MildImpairment (1336)",
+    "NoImpairment (1072)",
+    "NoImpairment (470)",
+    "VeryMildImpairment (1435)",
+    "MildImpairment (943)"
+  ],
+  "test_source": "official test folder of the dataset",
+  "final_counts": {
+    "dev/mild_impairment": 2433,
+    "dev/moderate_impairment": 2559,
+    "dev/no_impairment": 2553,
+    "dev/very_mild_impairment": 2502,
+    "test/mild_impairment": 179,
+    "test/moderate_impairment": 12,
+    "test/no_impairment": 640,
+    "test/very_mild_impairment": 448
+  },
+  "image_size_mode": "128x128"
+}

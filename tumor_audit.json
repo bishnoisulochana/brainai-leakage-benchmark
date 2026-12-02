@@ -1,0 +1,55 @@
+{
+  "task": "tumor",
+  "files_read": 7200,
+  "unreadable": 0,
+  "folder_counts": {
+    "test/glioma": 400,
+    "test/meningioma": 400,
+    "test/notumor": 400,
+    "test/pituitary": 400,
+    "train/glioma": 1400,
+    "train/meningioma": 1400,
+    "train/notumor": 1400,
+    "train/pituitary": 1400
+  },
+  "classes": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "removed_label_conflict": 0,
+  "removed_exact_duplicates": 187,
+  "removed_dev_copies_of_test_images": 167,
+  "group_rule": "perceptual_hash",
+  "n_groups": 6756,
+  "largest_groups": [
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "filename_examples": [
+    "Te-no_78",
+    "Te-pi_261",
+    "Tr-me_1149",
+    "Te-pi_131",
+    "Te-gl_207",
+    "Tr-pi_353",
+    "Tr-me_174",
+    "Tr-me_1263"
+  ],
+  "test_source": "official test folder of the dataset",
+  "final_counts": {
+    "dev/glioma": 1396,
+    "dev/meningioma": 1287,
+    "dev/notumor": 1217,
+    "dev/pituitary": 1362,
+    "test/glioma": 386,
+    "test/meningioma": 398,
+    "test/notumor": 400,
+    "test/pituitary": 400
+  },
+  "image_size_mode": "512x512"
+}

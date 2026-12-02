@@ -1,0 +1,17 @@
+dataset,cls,path
+tumor,glioma,tumor/Testing/glioma/Te-gl_336.jpg
+tumor,meningioma,tumor/Testing/meningioma/Te-me_14.jpg
+tumor,notumor,tumor/Testing/notumor/Te-no_338.jpg
+tumor,pituitary,tumor/Testing/pituitary/Te-pi_338.jpg
+alzheimer,mild_impairment,alzheimer/Combined Dataset/test/Mild Impairment/31.jpg
+alzheimer,moderate_impairment,alzheimer/Combined Dataset/test/Moderate Impairment/19.jpg
+alzheimer,no_impairment,alzheimer/Combined Dataset/test/No Impairment/14 (79).jpg
+alzheimer,very_mild_impairment,alzheimer/Combined Dataset/test/Very Mild Impairment/8 (68).jpg
+oasis,mild_or_moderate,oasis/mild_or_moderate/pidOAS10137__OAS1_0137_MR1_mpr-1_121.jpg
+oasis,non_demented,oasis/non_demented/pidOAS10017__OAS1_0017_MR1_mpr-1_112.jpg
+oasis,very_mild,oasis/very_mild/pidOAS10287__OAS1_0287_MR1_mpr-1_142.jpg
+stroke,normal,stroke/Brain_Data_Organised/Normal/49 (12).jpg
+stroke,stroke,stroke/Brain_Data_Organised/Stroke/77 (20).jpg
+tumor_figshare,glioma,tumor_figshare/glioma/pidMR050687C__2637.png
+tumor_figshare,meningioma,tumor_figshare/meningioma/pid101016__10.png
+tumor_figshare,pituitary,tumor_figshare/pituitary/pid106062__924.png

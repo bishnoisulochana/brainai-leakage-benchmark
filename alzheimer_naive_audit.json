@@ -1,0 +1,33 @@
+{
+  "task": "alzheimer_naive",
+  "classes": [
+    "mild_impairment",
+    "moderate_impairment",
+    "no_impairment",
+    "very_mild_impairment"
+  ],
+  "files_read": 11519,
+  "unreadable": 0,
+  "folder_counts": {
+    "all/mild_impairment": 2739,
+    "all/moderate_impairment": 2572,
+    "all/no_impairment": 3200,
+    "all/very_mild_impairment": 3008
+  },
+  "removed_label_conflict": 0,
+  "removed_exact_duplicates": 0,
+  "removed_dev_copies_of_test_images": 0,
+  "test_source": "naive: random image-level 20%, no duplicate removal",
+  "group_rule": "none",
+  "n_groups": 11519,
+  "final_counts": {
+    "dev/mild_impairment": 2191,
+    "dev/moderate_impairment": 2058,
+    "dev/no_impairment": 2560,
+    "dev/very_mild_impairment": 2406,
+    "test/mild_impairment": 548,
+    "test/moderate_impairment": 514,
+    "test/no_impairment": 640,
+    "test/very_mild_impairment": 602
+  }
+}

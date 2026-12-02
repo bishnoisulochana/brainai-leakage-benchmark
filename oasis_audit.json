@@ -1,0 +1,48 @@
+{
+  "task": "oasis",
+  "files_read": 7287,
+  "unreadable": 0,
+  "folder_counts": {
+    "train/mild_or_moderate": 483,
+    "train/non_demented": 5586,
+    "train/very_mild": 1218
+  },
+  "classes": [
+    "mild_or_moderate",
+    "non_demented",
+    "very_mild"
+  ],
+  "removed_label_conflict": 0,
+  "removed_exact_duplicates": 0,
+  "removed_dev_copies_of_test_images": 0,
+  "n_patients": 347,
+  "group_rule": "patient_id",
+  "n_groups": 347,
+  "largest_groups": [
+    21,
+    21,
+    21,
+    21,
+    21
+  ],
+  "filename_examples": [
+    "pidOAS10359__OAS1_0359_MR1_mpr-1_160",
+    "pidOAS10199__OAS1_0199_MR1_mpr-1_130",
+    "pidOAS10034__OAS1_0034_MR1_mpr-1_148",
+    "pidOAS10066__OAS1_0066_MR1_mpr-1_112",
+    "pidOAS10138__OAS1_0138_MR1_mpr-1_103",
+    "pidOAS10325__OAS1_0325_MR1_mpr-1_139",
+    "pidOAS10186__OAS1_0186_MR1_mpr-1_160",
+    "pidOAS10134__OAS1_0134_MR1_mpr-1_139"
+  ],
+  "test_source": "stratified group hold-out, 20%",
+  "final_counts": {
+    "dev/mild_or_moderate": 378,
+    "dev/non_demented": 4473,
+    "dev/very_mild": 966,
+    "test/mild_or_moderate": 105,
+    "test/non_demented": 1113,
+    "test/very_mild": 252
+  },
+  "image_size_mode": "496x248"
+}

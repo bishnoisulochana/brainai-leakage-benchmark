@@ -1,0 +1,1280 @@
+path,y,pred,gate_attention_share
+alzheimer/Combined Dataset/test/Mild Impairment/1 (10).jpg,0,0,0.3344982
+alzheimer/Combined Dataset/test/Mild Impairment/1 (11).jpg,0,0,0.33809903
+alzheimer/Combined Dataset/test/Mild Impairment/1 (14).jpg,0,3,0.3243685
+alzheimer/Combined Dataset/test/Mild Impairment/1 (15).jpg,0,0,0.34612122
+alzheimer/Combined Dataset/test/Mild Impairment/1 (2).jpg,0,0,0.36049205
+alzheimer/Combined Dataset/test/Mild Impairment/1 (25).jpg,0,2,0.3653797
+alzheimer/Combined Dataset/test/Mild Impairment/10 (12).jpg,0,0,0.32513466
+alzheimer/Combined Dataset/test/Mild Impairment/10 (2).jpg,0,0,0.3523176
+alzheimer/Combined Dataset/test/Mild Impairment/10 (7).jpg,0,0,0.3346017
+alzheimer/Combined Dataset/test/Mild Impairment/11 (10).jpg,0,0,0.3142951
+alzheimer/Combined Dataset/test/Mild Impairment/11 (14).jpg,0,0,0.3076769
+alzheimer/Combined Dataset/test/Mild Impairment/11 (22).jpg,0,0,0.32927018
+alzheimer/Combined Dataset/test/Mild Impairment/11 (23).jpg,0,0,0.3278792
+alzheimer/Combined Dataset/test/Mild Impairment/11 (24).jpg,0,0,0.34185973
+alzheimer/Combined Dataset/test/Mild Impairment/11 (25).jpg,0,0,0.31941223
+alzheimer/Combined Dataset/test/Mild Impairment/11 (26).jpg,0,0,0.31404397
+alzheimer/Combined Dataset/test/Mild Impairment/11 (28).jpg,0,0,0.35053846
+alzheimer/Combined Dataset/test/Mild Impairment/12 (11).jpg,0,0,0.31672066
+alzheimer/Combined Dataset/test/Mild Impairment/12 (13).jpg,0,0,0.35728866
+alzheimer/Combined Dataset/test/Mild Impairment/12 (16).jpg,0,0,0.31922325
+alzheimer/Combined Dataset/test/Mild Impairment/12 (23).jpg,0,0,0.32181177
+alzheimer/Combined Dataset/test/Mild Impairment/12 (3).jpg,0,0,0.31970772
+alzheimer/Combined Dataset/test/Mild Impairment/13 (14).jpg,0,0,0.31839985
+alzheimer/Combined Dataset/test/Mild Impairment/13 (22).jpg,0,0,0.32082847
+alzheimer/Combined Dataset/test/Mild Impairment/13 (27).jpg,0,0,0.33668238
+alzheimer/Combined Dataset/test/Mild Impairment/13 (3).jpg,0,0,0.32324666
+alzheimer/Combined Dataset/test/Mild Impairment/13 (6).jpg,0,0,0.3368488
+alzheimer/Combined Dataset/test/Mild Impairment/13 (8).jpg,0,0,0.34445262
+alzheimer/Combined Dataset/test/Mild Impairment/14 (15).jpg,0,0,0.32272822
+alzheimer/Combined Dataset/test/Mild Impairment/14 (23).jpg,0,0,0.33272043
+alzheimer/Combined Dataset/test/Mild Impairment/14 (28).jpg,0,0,0.32141995
+alzheimer/Combined Dataset/test/Mild Impairment/14 (7).jpg,0,0,0.3393663
+alzheimer/Combined Dataset/test/Mild Impairment/15 (14).jpg,0,3,0.3390544
+alzheimer/Combined Dataset/test/Mild Impairment/15 (21).jpg,0,0,0.32316485
+alzheimer/Combined Dataset/test/Mild Impairment/15 (24).jpg,0,0,0.3407711
+alzheimer/Combined Dataset/test/Mild Impairment/15 (27).jpg,0,0,0.33743513
+alzheimer/Combined Dataset/test/Mild Impairment/15 (4).jpg,0,0,0.3549871
+alzheimer/Combined Dataset/test/Mild Impairment/16 (14).jpg,0,0,0.33995447
+alzheimer/Combined Dataset/test/Mild Impairment/16 (19).jpg,0,0,0.3338483
+alzheimer/Combined Dataset/test/Mild Impairment/16 (2).jpg,0,0,0.31829235
+alzheimer/Combined Dataset/test/Mild Impairment/16 (22).jpg,0,0,0.32394814
+alzheimer/Combined Dataset/test/Mild Impairment/16 (23).jpg,0,0,0.34945828
+alzheimer/Combined Dataset/test/Mild Impairment/16 (24).jpg,0,0,0.34190097
+alzheimer/Combined Dataset/test/Mild Impairment/16 (28).jpg,0,0,0.3165431
+alzheimer/Combined Dataset/test/Mild Impairment/17 (12).jpg,0,0,0.32369778
+alzheimer/Combined Dataset/test/Mild Impairment/17 (17).jpg,0,0,0.33517846
+alzheimer/Combined Dataset/test/Mild Impairment/17 (22).jpg,0,0,0.32276765
+alzheimer/Combined Dataset/test/Mild Impairment/18 (12).jpg,0,0,0.3260234
+alzheimer/Combined Dataset/test/Mild Impairment/18 (13).jpg,0,0,0.35587755
+alzheimer/Combined Dataset/test/Mild Impairment/18 (18).jpg,0,0,0.34361246
+alzheimer/Combined Dataset/test/Mild Impairment/18 (24).jpg,0,0,0.35083488
+alzheimer/Combined Dataset/test/Mild Impairment/18 (25).jpg,0,0,0.3559751
+alzheimer/Combined Dataset/test/Mild Impairment/18 (8).jpg,0,0,0.32313922
+alzheimer/Combined Dataset/test/Mild Impairment/19 (13).jpg,0,0,0.36058426
+alzheimer/Combined Dataset/test/Mild Impairment/19 (14).jpg,0,0,0.32700828
+alzheimer/Combined Dataset/test/Mild Impairment/19 (15).jpg,0,0,0.32711908
+alzheimer/Combined Dataset/test/Mild Impairment/19 (27).jpg,0,0,0.32955426
+alzheimer/Combined Dataset/test/Mild Impairment/2 (11).jpg,0,0,0.3456787
+alzheimer/Combined Dataset/test/Mild Impairment/2 (17).jpg,0,0,0.31567252
+alzheimer/Combined Dataset/test/Mild Impairment/2 (24).jpg,0,0,0.323902
+alzheimer/Combined Dataset/test/Mild Impairment/2 (25).jpg,0,0,0.35201216
+alzheimer/Combined Dataset/test/Mild Impairment/2 (4).jpg,0,0,0.3361239
+alzheimer/Combined Dataset/test/Mild Impairment/20 (17).jpg,0,0,0.32907626
+alzheimer/Combined Dataset/test/Mild Impairment/20 (23).jpg,0,0,0.31752086
+alzheimer/Combined Dataset/test/Mild Impairment/20 (24).jpg,0,0,0.34557414
+alzheimer/Combined Dataset/test/Mild Impairment/20 (28).jpg,0,0,0.33734992
+alzheimer/Combined Dataset/test/Mild Impairment/20 (3).jpg,0,0,0.341699
+alzheimer/Combined Dataset/test/Mild Impairment/20 (8).jpg,0,0,0.32216823
+alzheimer/Combined Dataset/test/Mild Impairment/20.jpg,0,0,0.32433888
+alzheimer/Combined Dataset/test/Mild Impairment/21 (16).jpg,0,0,0.30493873
+alzheimer/Combined Dataset/test/Mild Impairment/21 (17).jpg,0,0,0.33894885
+alzheimer/Combined Dataset/test/Mild Impairment/21 (18).jpg,0,0,0.34419593
+alzheimer/Combined Dataset/test/Mild Impairment/21 (19).jpg,0,0,0.31800443
+alzheimer/Combined Dataset/test/Mild Impairment/21 (26).jpg,0,0,0.3409223
+alzheimer/Combined Dataset/test/Mild Impairment/21 (27).jpg,0,0,0.35130575
+alzheimer/Combined Dataset/test/Mild Impairment/21 (4).jpg,0,0,0.34604362
+alzheimer/Combined Dataset/test/Mild Impairment/21 (9).jpg,0,0,0.32294062
+alzheimer/Combined Dataset/test/Mild Impairment/22 (13).jpg,0,0,0.35501012
+alzheimer/Combined Dataset/test/Mild Impairment/22 (14).jpg,0,0,0.33276168
+alzheimer/Combined Dataset/test/Mild Impairment/22 (18).jpg,0,0,0.33579406
+alzheimer/Combined Dataset/test/Mild Impairment/22 (27).jpg,0,0,0.3573704
+alzheimer/Combined Dataset/test/Mild Impairment/22 (28).jpg,0,0,0.34801328
+alzheimer/Combined Dataset/test/Mild Impairment/22 (3).jpg,0,0,0.3358264
+alzheimer/Combined Dataset/test/Mild Impairment/22 (5).jpg,0,0,0.32487872
+alzheimer/Combined Dataset/test/Mild Impairment/23 (10).jpg,0,0,0.32660815
+alzheimer/Combined Dataset/test/Mild Impairment/23 (14).jpg,0,0,0.3244642
+alzheimer/Combined Dataset/test/Mild Impairment/23 (20).jpg,0,0,0.35524282
+alzheimer/Combined Dataset/test/Mild Impairment/23 (24).jpg,0,0,0.38420376
+alzheimer/Combined Dataset/test/Mild Impairment/23 (27).jpg,0,0,0.36483267
+alzheimer/Combined Dataset/test/Mild Impairment/23 (3).jpg,0,0,0.34310594
+alzheimer/Combined Dataset/test/Mild Impairment/23 (9).jpg,0,0,0.35624158
+alzheimer/Combined Dataset/test/Mild Impairment/23.jpg,0,0,0.35185242
+alzheimer/Combined Dataset/test/Mild Impairment/24 (10).jpg,0,3,0.33651212
+alzheimer/Combined Dataset/test/Mild Impairment/24 (17).jpg,0,0,0.33544973
+alzheimer/Combined Dataset/test/Mild Impairment/24 (19).jpg,0,0,0.31882328
+alzheimer/Combined Dataset/test/Mild Impairment/24 (2).jpg,0,0,0.3156217
+alzheimer/Combined Dataset/test/Mild Impairment/24 (25).jpg,0,0,0.307596
+alzheimer/Combined Dataset/test/Mild Impairment/24 (3).jpg,0,0,0.3328293
+alzheimer/Combined Dataset/test/Mild Impairment/24 (8).jpg,0,0,0.32638642
+alzheimer/Combined Dataset/test/Mild Impairment/24.jpg,0,0,0.33177125
+alzheimer/Combined Dataset/test/Mild Impairment/25 (15).jpg,0,0,0.3276431
+alzheimer/Combined Dataset/test/Mild Impairment/25 (22).jpg,0,0,0.33062425
+alzheimer/Combined Dataset/test/Mild Impairment/25 (23).jpg,0,0,0.32512432
+alzheimer/Combined Dataset/test/Mild Impairment/25 (24).jpg,0,0,0.34645092
+alzheimer/Combined Dataset/test/Mild Impairment/25 (25).jpg,0,0,0.3218179
+alzheimer/Combined Dataset/test/Mild Impairment/25 (8).jpg,0,0,0.3343808
+alzheimer/Combined Dataset/test/Mild Impairment/26 (15).jpg,0,0,0.33973977
+alzheimer/Combined Dataset/test/Mild Impairment/26 (18).jpg,0,0,0.367546
+alzheimer/Combined Dataset/test/Mild Impairment/26 (21).jpg,0,0,0.33849344
+alzheimer/Combined Dataset/test/Mild Impairment/26 (23).jpg,0,0,0.310201
+alzheimer/Combined Dataset/test/Mild Impairment/26 (24).jpg,0,0,0.30670705
+alzheimer/Combined Dataset/test/Mild Impairment/26 (25).jpg,0,0,0.3198953
+alzheimer/Combined Dataset/test/Mild Impairment/26 (3).jpg,0,0,0.30370086
+alzheimer/Combined Dataset/test/Mild Impairment/27 (14).jpg,0,0,0.30730313
+alzheimer/Combined Dataset/test/Mild Impairment/27 (7).jpg,0,0,0.33875635
+alzheimer/Combined Dataset/test/Mild Impairment/28 (15).jpg,0,0,0.32562396
+alzheimer/Combined Dataset/test/Mild Impairment/28 (17).jpg,0,0,0.3263331
+alzheimer/Combined Dataset/test/Mild Impairment/28 (19).jpg,0,0,0.3160629
+alzheimer/Combined Dataset/test/Mild Impairment/28 (24).jpg,0,0,0.30929926
+alzheimer/Combined Dataset/test/Mild Impairment/28 (25).jpg,0,0,0.3178926
+alzheimer/Combined Dataset/test/Mild Impairment/28 (28).jpg,0,0,0.32735938
+alzheimer/Combined Dataset/test/Mild Impairment/28 (9).jpg,0,0,0.3241099
+alzheimer/Combined Dataset/test/Mild Impairment/29 (19).jpg,0,0,0.31460893
+alzheimer/Combined Dataset/test/Mild Impairment/29 (4).jpg,0,0,0.3271862
+alzheimer/Combined Dataset/test/Mild Impairment/3 (24).jpg,0,0,0.35207778
+alzheimer/Combined Dataset/test/Mild Impairment/3 (5).jpg,0,0,0.32304564
+alzheimer/Combined Dataset/test/Mild Impairment/30 (20).jpg,0,0,0.32039568
+alzheimer/Combined Dataset/test/Mild Impairment/30 (22).jpg,0,0,0.32322645
+alzheimer/Combined Dataset/test/Mild Impairment/30 (26).jpg,0,0,0.3376032
+alzheimer/Combined Dataset/test/Mild Impairment/30 (4).jpg,0,0,0.3212707
+alzheimer/Combined Dataset/test/Mild Impairment/30 (7).jpg,0,0,0.33668846
+alzheimer/Combined Dataset/test/Mild Impairment/31 (14).jpg,0,0,0.31334472
+alzheimer/Combined Dataset/test/Mild Impairment/31 (17).jpg,0,0,0.31675196
+alzheimer/Combined Dataset/test/Mild Impairment/31 (21).jpg,0,0,0.3328119
+alzheimer/Combined Dataset/test/Mild Impairment/31 (23).jpg,0,0,0.31686518
+alzheimer/Combined Dataset/test/Mild Impairment/31 (28).jpg,0,0,0.3281544
+alzheimer/Combined Dataset/test/Mild Impairment/31 (8).jpg,0,3,0.33631426
+alzheimer/Combined Dataset/test/Mild Impairment/31 (9).jpg,0,0,0.32229975
+alzheimer/Combined Dataset/test/Mild Impairment/31.jpg,0,0,0.3172851
+alzheimer/Combined Dataset/test/Mild Impairment/32 (11).jpg,0,0,0.3022255
+alzheimer/Combined Dataset/test/Mild Impairment/32 (14).jpg,0,0,0.32327378
+alzheimer/Combined Dataset/test/Mild Impairment/32 (16).jpg,0,3,0.31669605
+alzheimer/Combined Dataset/test/Mild Impairment/32 (20).jpg,0,0,0.30848196
+alzheimer/Combined Dataset/test/Mild Impairment/32 (24).jpg,0,0,0.31240696
+alzheimer/Combined Dataset/test/Mild Impairment/32 (6).jpg,0,0,0.33113673
+alzheimer/Combined Dataset/test/Mild Impairment/4 (14).jpg,0,0,0.3121845
+alzheimer/Combined Dataset/test/Mild Impairment/4 (2).jpg,0,0,0.33325142
+alzheimer/Combined Dataset/test/Mild Impairment/4 (26).jpg,0,0,0.3044205
+alzheimer/Combined Dataset/test/Mild Impairment/4 (9).jpg,0,0,0.3326251
+alzheimer/Combined Dataset/test/Mild Impairment/5 (15).jpg,0,0,0.315838
+alzheimer/Combined Dataset/test/Mild Impairment/5 (20).jpg,0,0,0.3077712
+alzheimer/Combined Dataset/test/Mild Impairment/5 (26).jpg,0,0,0.29612786
+alzheimer/Combined Dataset/test/Mild Impairment/5 (5).jpg,0,0,0.31571323
+alzheimer/Combined Dataset/test/Mild Impairment/6 (14).jpg,0,0,0.30162752
+alzheimer/Combined Dataset/test/Mild Impairment/6 (16).jpg,0,0,0.34435284
+alzheimer/Combined Dataset/test/Mild Impairment/6 (17).jpg,0,0,0.3381367
+alzheimer/Combined Dataset/test/Mild Impairment/6 (21).jpg,0,0,0.32418963
+alzheimer/Combined Dataset/test/Mild Impairment/6 (28).jpg,0,0,0.33716708
+alzheimer/Combined Dataset/test/Mild Impairment/6 (3).jpg,0,0,0.31929198
+alzheimer/Combined Dataset/test/Mild Impairment/6 (7).jpg,0,0,0.3222586
+alzheimer/Combined Dataset/test/Mild Impairment/7 (12).jpg,0,0,0.3209263
+alzheimer/Combined Dataset/test/Mild Impairment/7 (16).jpg,0,0,0.3426418
+alzheimer/Combined Dataset/test/Mild Impairment/7 (2).jpg,0,0,0.34046364
+alzheimer/Combined Dataset/test/Mild Impairment/7 (26).jpg,0,0,0.31682995
+alzheimer/Combined Dataset/test/Mild Impairment/7 (4).jpg,0,0,0.33909515
+alzheimer/Combined Dataset/test/Mild Impairment/8 (10).jpg,0,0,0.3222626
+alzheimer/Combined Dataset/test/Mild Impairment/8 (13).jpg,0,0,0.32809016
+alzheimer/Combined Dataset/test/Mild Impairment/8 (15).jpg,0,0,0.3356623
+alzheimer/Combined Dataset/test/Mild Impairment/8 (18).jpg,0,0,0.30471995
+alzheimer/Combined Dataset/test/Mild Impairment/8 (21).jpg,0,0,0.3641003
+alzheimer/Combined Dataset/test/Mild Impairment/8 (22).jpg,0,0,0.3252686
+alzheimer/Combined Dataset/test/Mild Impairment/8 (28).jpg,0,0,0.34546208
+alzheimer/Combined Dataset/test/Mild Impairment/8 (3).jpg,0,0,0.31741068
+alzheimer/Combined Dataset/test/Mild Impairment/8 (9).jpg,0,0,0.33561295
+alzheimer/Combined Dataset/test/Mild Impairment/8.jpg,0,0,0.32797623
+alzheimer/Combined Dataset/test/Mild Impairment/9 (11).jpg,0,0,0.331656
+alzheimer/Combined Dataset/test/Mild Impairment/9 (16).jpg,0,0,0.33680332
+alzheimer/Combined Dataset/test/Mild Impairment/9 (2).jpg,0,0,0.36455938
+alzheimer/Combined Dataset/test/Mild Impairment/9 (5).jpg,0,0,0.33478138
+alzheimer/Combined Dataset/test/Moderate Impairment/12.jpg,1,1,0.75479156
+alzheimer/Combined Dataset/test/Moderate Impairment/13 (2).jpg,1,1,0.76996535
+alzheimer/Combined Dataset/test/Moderate Impairment/14.jpg,1,1,0.72818637
+alzheimer/Combined Dataset/test/Moderate Impairment/16 (2).jpg,1,1,0.7594184
+alzheimer/Combined Dataset/test/Moderate Impairment/17 (2).jpg,1,1,0.75348616
+alzheimer/Combined Dataset/test/Moderate Impairment/17.jpg,1,1,0.7443815
+alzheimer/Combined Dataset/test/Moderate Impairment/18.jpg,1,1,0.7533832
+alzheimer/Combined Dataset/test/Moderate Impairment/19.jpg,1,1,0.7403501
+alzheimer/Combined Dataset/test/Moderate Impairment/22 (2).jpg,1,1,0.7349367
+alzheimer/Combined Dataset/test/Moderate Impairment/27 (2).jpg,1,1,0.7522816
+alzheimer/Combined Dataset/test/Moderate Impairment/27.jpg,1,1,0.6860745
+alzheimer/Combined Dataset/test/Moderate Impairment/9 (2).jpg,1,1,0.725911
+alzheimer/Combined Dataset/test/No Impairment/1 (16).jpg,2,2,0.3699945
+alzheimer/Combined Dataset/test/No Impairment/1 (21).jpg,2,2,0.4124137
+alzheimer/Combined Dataset/test/No Impairment/1 (28).jpg,2,2,0.43456295
+alzheimer/Combined Dataset/test/No Impairment/1 (33).jpg,2,2,0.41782528
+alzheimer/Combined Dataset/test/No Impairment/1 (35).jpg,2,2,0.39974758
+alzheimer/Combined Dataset/test/No Impairment/1 (47).jpg,2,2,0.39624763
+alzheimer/Combined Dataset/test/No Impairment/1 (56).jpg,2,2,0.41325763
+alzheimer/Combined Dataset/test/No Impairment/1 (57).jpg,2,2,0.37304956
+alzheimer/Combined Dataset/test/No Impairment/1 (59).jpg,2,2,0.37861
+alzheimer/Combined Dataset/test/No Impairment/1 (64).jpg,2,2,0.369618
+alzheimer/Combined Dataset/test/No Impairment/1 (68).jpg,2,2,0.40683964
+alzheimer/Combined Dataset/test/No Impairment/1 (72).jpg,2,2,0.3679003
+alzheimer/Combined Dataset/test/No Impairment/1 (73).jpg,2,2,0.37368175
+alzheimer/Combined Dataset/test/No Impairment/1 (74).jpg,2,2,0.38313082
+alzheimer/Combined Dataset/test/No Impairment/1 (77).jpg,2,2,0.40407804
+alzheimer/Combined Dataset/test/No Impairment/1 (82).jpg,2,2,0.40869102
+alzheimer/Combined Dataset/test/No Impairment/1 (87).jpg,2,2,0.41257694
+alzheimer/Combined Dataset/test/No Impairment/1 (9).jpg,2,2,0.3441293
+alzheimer/Combined Dataset/test/No Impairment/1 (93).jpg,2,2,0.38859797
+alzheimer/Combined Dataset/test/No Impairment/10 (14).jpg,2,2,0.40641683
+alzheimer/Combined Dataset/test/No Impairment/10 (16).jpg,2,2,0.42655742
+alzheimer/Combined Dataset/test/No Impairment/10 (21).jpg,2,2,0.38127697
+alzheimer/Combined Dataset/test/No Impairment/10 (23).jpg,2,2,0.40893957
+alzheimer/Combined Dataset/test/No Impairment/10 (29).jpg,2,2,0.39947113
+alzheimer/Combined Dataset/test/No Impairment/10 (34).jpg,2,2,0.41585237
+alzheimer/Combined Dataset/test/No Impairment/10 (42).jpg,2,2,0.39303377
+alzheimer/Combined Dataset/test/No Impairment/10 (43).jpg,2,2,0.40786004
+alzheimer/Combined Dataset/test/No Impairment/10 (46).jpg,2,2,0.39839393
+alzheimer/Combined Dataset/test/No Impairment/10 (50).jpg,2,2,0.43756625
+alzheimer/Combined Dataset/test/No Impairment/10 (52).jpg,2,2,0.39422107
+alzheimer/Combined Dataset/test/No Impairment/10 (6).jpg,2,2,0.41435468
+alzheimer/Combined Dataset/test/No Impairment/10 (61).jpg,2,2,0.39259717
+alzheimer/Combined Dataset/test/No Impairment/10 (67).jpg,2,2,0.39682513
+alzheimer/Combined Dataset/test/No Impairment/10 (73).jpg,2,2,0.38605103
+alzheimer/Combined Dataset/test/No Impairment/10 (80).jpg,2,2,0.40743497
+alzheimer/Combined Dataset/test/No Impairment/10 (9).jpg,2,2,0.35212678
+alzheimer/Combined Dataset/test/No Impairment/10 (90).jpg,2,2,0.41166475
+alzheimer/Combined Dataset/test/No Impairment/11 (10).jpg,2,2,0.39531848
+alzheimer/Combined Dataset/test/No Impairment/11 (2).jpg,2,2,0.4039042
+alzheimer/Combined Dataset/test/No Impairment/11 (20).jpg,2,2,0.40149617
+alzheimer/Combined Dataset/test/No Impairment/11 (27).jpg,2,2,0.39824638
+alzheimer/Combined Dataset/test/No Impairment/11 (30).jpg,2,2,0.4139386
+alzheimer/Combined Dataset/test/No Impairment/11 (31).jpg,2,2,0.4034192
+alzheimer/Combined Dataset/test/No Impairment/11 (33).jpg,2,2,0.37471652
+alzheimer/Combined Dataset/test/No Impairment/11 (41).jpg,2,2,0.39463046
+alzheimer/Combined Dataset/test/No Impairment/11 (44).jpg,2,2,0.40288964
+alzheimer/Combined Dataset/test/No Impairment/11 (51).jpg,2,2,0.38282213
+alzheimer/Combined Dataset/test/No Impairment/11 (52).jpg,2,2,0.39007822
+alzheimer/Combined Dataset/test/No Impairment/11 (54).jpg,2,2,0.39033753
+alzheimer/Combined Dataset/test/No Impairment/11 (55).jpg,2,2,0.41892257
+alzheimer/Combined Dataset/test/No Impairment/11 (60).jpg,2,2,0.40778646
+alzheimer/Combined Dataset/test/No Impairment/11 (63).jpg,2,2,0.42887667
+alzheimer/Combined Dataset/test/No Impairment/11 (64).jpg,2,2,0.43830296
+alzheimer/Combined Dataset/test/No Impairment/11 (66).jpg,2,2,0.39892086
+alzheimer/Combined Dataset/test/No Impairment/11 (68).jpg,2,2,0.41823697
+alzheimer/Combined Dataset/test/No Impairment/11 (72).jpg,2,2,0.39794183
+alzheimer/Combined Dataset/test/No Impairment/11 (91).jpg,2,2,0.3673508
+alzheimer/Combined Dataset/test/No Impairment/11 (94).jpg,2,2,0.40345126
+alzheimer/Combined Dataset/test/No Impairment/11.jpg,2,2,0.39863124
+alzheimer/Combined Dataset/test/No Impairment/12 (16).jpg,2,2,0.41032395
+alzheimer/Combined Dataset/test/No Impairment/12 (2).jpg,2,2,0.4207654
+alzheimer/Combined Dataset/test/No Impairment/12 (24).jpg,2,2,0.4009649
+alzheimer/Combined Dataset/test/No Impairment/12 (3).jpg,2,2,0.40984577
+alzheimer/Combined Dataset/test/No Impairment/12 (31).jpg,2,2,0.39888737
+alzheimer/Combined Dataset/test/No Impairment/12 (4).jpg,2,2,0.3983195
+alzheimer/Combined Dataset/test/No Impairment/12 (59).jpg,2,2,0.42245966
+alzheimer/Combined Dataset/test/No Impairment/12 (64).jpg,2,2,0.42070723
+alzheimer/Combined Dataset/test/No Impairment/12 (68).jpg,2,2,0.41431186
+alzheimer/Combined Dataset/test/No Impairment/12 (8).jpg,2,2,0.4005868
+alzheimer/Combined Dataset/test/No Impairment/12 (80).jpg,2,2,0.4131424
+alzheimer/Combined Dataset/test/No Impairment/12 (83).jpg,2,2,0.41226032
+alzheimer/Combined Dataset/test/No Impairment/12 (89).jpg,2,2,0.41673723
+alzheimer/Combined Dataset/test/No Impairment/12 (9).jpg,2,2,0.37683383
+alzheimer/Combined Dataset/test/No Impairment/12 (91).jpg,2,2,0.38752246
+alzheimer/Combined Dataset/test/No Impairment/12 (95).jpg,2,2,0.43450204
+alzheimer/Combined Dataset/test/No Impairment/12 (99).jpg,2,2,0.39727518
+alzheimer/Combined Dataset/test/No Impairment/13 (100).jpg,2,2,0.39888507
+alzheimer/Combined Dataset/test/No Impairment/13 (14).jpg,2,2,0.39984956
+alzheimer/Combined Dataset/test/No Impairment/13 (21).jpg,2,2,0.39357322
+alzheimer/Combined Dataset/test/No Impairment/13 (26).jpg,2,2,0.41240662
+alzheimer/Combined Dataset/test/No Impairment/13 (27).jpg,2,2,0.41424155
+alzheimer/Combined Dataset/test/No Impairment/13 (32).jpg,2,2,0.4117065
+alzheimer/Combined Dataset/test/No Impairment/13 (38).jpg,2,2,0.41679436
+alzheimer/Combined Dataset/test/No Impairment/13 (42).jpg,2,2,0.40059623
+alzheimer/Combined Dataset/test/No Impairment/13 (45).jpg,2,2,0.4196703
+alzheimer/Combined Dataset/test/No Impairment/13 (48).jpg,2,2,0.4106615
+alzheimer/Combined Dataset/test/No Impairment/13 (60).jpg,2,2,0.40000013
+alzheimer/Combined Dataset/test/No Impairment/13 (65).jpg,2,2,0.38926044
+alzheimer/Combined Dataset/test/No Impairment/13 (67).jpg,2,2,0.42287233
+alzheimer/Combined Dataset/test/No Impairment/13 (69).jpg,2,2,0.4064402
+alzheimer/Combined Dataset/test/No Impairment/13 (74).jpg,2,2,0.4046887
+alzheimer/Combined Dataset/test/No Impairment/13 (94).jpg,2,2,0.41210163
+alzheimer/Combined Dataset/test/No Impairment/13 (98).jpg,2,2,0.43227223
+alzheimer/Combined Dataset/test/No Impairment/14 (100).jpg,2,2,0.40420392
+alzheimer/Combined Dataset/test/No Impairment/14 (15).jpg,2,2,0.41790327
+alzheimer/Combined Dataset/test/No Impairment/14 (2).jpg,2,2,0.41495764
+alzheimer/Combined Dataset/test/No Impairment/14 (20).jpg,2,2,0.39536473
+alzheimer/Combined Dataset/test/No Impairment/14 (28).jpg,2,2,0.41373855
+alzheimer/Combined Dataset/test/No Impairment/14 (34).jpg,2,2,0.4058042
+alzheimer/Combined Dataset/test/No Impairment/14 (35).jpg,2,2,0.40744755
+alzheimer/Combined Dataset/test/No Impairment/14 (44).jpg,2,2,0.40319481
+alzheimer/Combined Dataset/test/No Impairment/14 (48).jpg,2,2,0.3997794
+alzheimer/Combined Dataset/test/No Impairment/14 (51).jpg,2,2,0.42562255
+alzheimer/Combined Dataset/test/No Impairment/14 (53).jpg,2,2,0.42004246
+alzheimer/Combined Dataset/test/No Impairment/14 (54).jpg,2,2,0.39174297
+alzheimer/Combined Dataset/test/No Impairment/14 (57).jpg,2,2,0.4157989
+alzheimer/Combined Dataset/test/No Impairment/14 (58).jpg,2,2,0.42018688
+alzheimer/Combined Dataset/test/No Impairment/14 (60).jpg,2,2,0.39735562
+alzheimer/Combined Dataset/test/No Impairment/14 (79).jpg,2,2,0.40452904
+alzheimer/Combined Dataset/test/No Impairment/14 (83).jpg,2,2,0.4122055
+alzheimer/Combined Dataset/test/No Impairment/14 (88).jpg,2,2,0.4119902
+alzheimer/Combined Dataset/test/No Impairment/14 (91).jpg,2,2,0.37239522
+alzheimer/Combined Dataset/test/No Impairment/14 (97).jpg,2,2,0.41168624
+alzheimer/Combined Dataset/test/No Impairment/14 (99).jpg,2,2,0.39458424
+alzheimer/Combined Dataset/test/No Impairment/15 (18).jpg,2,2,0.39840966
+alzheimer/Combined Dataset/test/No Impairment/15 (2).jpg,2,2,0.42438313
+alzheimer/Combined Dataset/test/No Impairment/15 (23).jpg,2,2,0.41203666
+alzheimer/Combined Dataset/test/No Impairment/15 (27).jpg,2,2,0.4094903
+alzheimer/Combined Dataset/test/No Impairment/15 (3).jpg,2,2,0.4194104
+alzheimer/Combined Dataset/test/No Impairment/15 (33).jpg,2,2,0.39275095
+alzheimer/Combined Dataset/test/No Impairment/15 (40).jpg,2,2,0.4082345
+alzheimer/Combined Dataset/test/No Impairment/15 (5).jpg,2,2,0.40071014
+alzheimer/Combined Dataset/test/No Impairment/15 (55).jpg,2,2,0.38704112
+alzheimer/Combined Dataset/test/No Impairment/15 (56).jpg,2,2,0.4241272
+alzheimer/Combined Dataset/test/No Impairment/15 (66).jpg,2,2,0.37013677
+alzheimer/Combined Dataset/test/No Impairment/15 (70).jpg,2,2,0.42875484
+alzheimer/Combined Dataset/test/No Impairment/15 (76).jpg,2,2,0.4157258
+alzheimer/Combined Dataset/test/No Impairment/15 (79).jpg,2,2,0.39810094
+alzheimer/Combined Dataset/test/No Impairment/15 (8).jpg,2,2,0.40789092
+alzheimer/Combined Dataset/test/No Impairment/15 (84).jpg,2,2,0.41382006
+alzheimer/Combined Dataset/test/No Impairment/15 (93).jpg,2,2,0.41111118
+alzheimer/Combined Dataset/test/No Impairment/16 (11).jpg,2,2,0.4162207
+alzheimer/Combined Dataset/test/No Impairment/16 (12).jpg,2,2,0.43327323
+alzheimer/Combined Dataset/test/No Impairment/16 (14).jpg,2,2,0.4264848
+alzheimer/Combined Dataset/test/No Impairment/16 (15).jpg,2,2,0.41116637
+alzheimer/Combined Dataset/test/No Impairment/16 (16).jpg,2,2,0.43348843
+alzheimer/Combined Dataset/test/No Impairment/16 (27).jpg,2,2,0.4075952
+alzheimer/Combined Dataset/test/No Impairment/16 (29).jpg,2,2,0.40677986
+alzheimer/Combined Dataset/test/No Impairment/16 (31).jpg,2,2,0.4136069
+alzheimer/Combined Dataset/test/No Impairment/16 (32).jpg,2,2,0.4154191
+alzheimer/Combined Dataset/test/No Impairment/16 (39).jpg,2,2,0.41660288
+alzheimer/Combined Dataset/test/No Impairment/16 (44).jpg,2,2,0.39949965
+alzheimer/Combined Dataset/test/No Impairment/16 (5).jpg,2,2,0.39204952
+alzheimer/Combined Dataset/test/No Impairment/16 (50).jpg,2,2,0.39176837
+alzheimer/Combined Dataset/test/No Impairment/16 (52).jpg,2,2,0.40790224
+alzheimer/Combined Dataset/test/No Impairment/16 (54).jpg,2,2,0.43129513
+alzheimer/Combined Dataset/test/No Impairment/16 (56).jpg,2,2,0.41360402
+alzheimer/Combined Dataset/test/No Impairment/16 (61).jpg,2,2,0.4113879
+alzheimer/Combined Dataset/test/No Impairment/16 (64).jpg,2,2,0.41392058
+alzheimer/Combined Dataset/test/No Impairment/16 (65).jpg,2,2,0.41415492
+alzheimer/Combined Dataset/test/No Impairment/16 (70).jpg,2,2,0.4266176
+alzheimer/Combined Dataset/test/No Impairment/16 (72).jpg,2,2,0.35472727
+alzheimer/Combined Dataset/test/No Impairment/16 (77).jpg,2,2,0.43214342
+alzheimer/Combined Dataset/test/No Impairment/16 (8).jpg,2,2,0.4046084
+alzheimer/Combined Dataset/test/No Impairment/16 (83).jpg,2,2,0.4206673
+alzheimer/Combined Dataset/test/No Impairment/16 (89).jpg,2,2,0.41528547
+alzheimer/Combined Dataset/test/No Impairment/16 (92).jpg,2,2,0.4014744
+alzheimer/Combined Dataset/test/No Impairment/16 (95).jpg,2,2,0.43168306
+alzheimer/Combined Dataset/test/No Impairment/16 (98).jpg,2,2,0.41501737
+alzheimer/Combined Dataset/test/No Impairment/17 (12).jpg,2,2,0.42150092
+alzheimer/Combined Dataset/test/No Impairment/17 (17).jpg,2,2,0.38435596
+alzheimer/Combined Dataset/test/No Impairment/17 (25).jpg,2,2,0.39178976
+alzheimer/Combined Dataset/test/No Impairment/17 (27).jpg,2,2,0.41383144
+alzheimer/Combined Dataset/test/No Impairment/17 (28).jpg,2,2,0.41869262
+alzheimer/Combined Dataset/test/No Impairment/17 (34).jpg,2,2,0.41891667
+alzheimer/Combined Dataset/test/No Impairment/17 (39).jpg,2,2,0.41181198
+alzheimer/Combined Dataset/test/No Impairment/17 (51).jpg,2,2,0.43853432
+alzheimer/Combined Dataset/test/No Impairment/17 (67).jpg,2,2,0.40628925
+alzheimer/Combined Dataset/test/No Impairment/17 (72).jpg,2,2,0.3654474
+alzheimer/Combined Dataset/test/No Impairment/17 (76).jpg,2,2,0.40757152
+alzheimer/Combined Dataset/test/No Impairment/17 (79).jpg,2,2,0.36937317
+alzheimer/Combined Dataset/test/No Impairment/17 (80).jpg,2,2,0.39501098
+alzheimer/Combined Dataset/test/No Impairment/17 (87).jpg,2,2,0.40700135
+alzheimer/Combined Dataset/test/No Impairment/17 (92).jpg,2,2,0.39250162
+alzheimer/Combined Dataset/test/No Impairment/17 (93).jpg,2,2,0.42133585
+alzheimer/Combined Dataset/test/No Impairment/17 (97).jpg,2,2,0.41207886
+alzheimer/Combined Dataset/test/No Impairment/17 (99).jpg,2,3,0.35673335
+alzheimer/Combined Dataset/test/No Impairment/17.jpg,2,2,0.41936523
+alzheimer/Combined Dataset/test/No Impairment/18 (12).jpg,2,2,0.42344505
+alzheimer/Combined Dataset/test/No Impairment/18 (17).jpg,2,2,0.36892754
+alzheimer/Combined Dataset/test/No Impairment/18 (18).jpg,2,2,0.4093358
+alzheimer/Combined Dataset/test/No Impairment/18 (2).jpg,2,2,0.42329672
+alzheimer/Combined Dataset/test/No Impairment/18 (27).jpg,2,2,0.40522438
+alzheimer/Combined Dataset/test/No Impairment/18 (3).jpg,2,2,0.44039318
+alzheimer/Combined Dataset/test/No Impairment/18 (31).jpg,2,2,0.4099374
+alzheimer/Combined Dataset/test/No Impairment/18 (32).jpg,2,2,0.4185298
+alzheimer/Combined Dataset/test/No Impairment/18 (34).jpg,2,2,0.41669032
+alzheimer/Combined Dataset/test/No Impairment/18 (35).jpg,2,2,0.41868716
+alzheimer/Combined Dataset/test/No Impairment/18 (36).jpg,2,2,0.40016526
+alzheimer/Combined Dataset/test/No Impairment/18 (38).jpg,2,2,0.42566296
+alzheimer/Combined Dataset/test/No Impairment/18 (39).jpg,2,2,0.41174263
+alzheimer/Combined Dataset/test/No Impairment/18 (4).jpg,2,2,0.43822992
+alzheimer/Combined Dataset/test/No Impairment/18 (43).jpg,2,2,0.37921515
+alzheimer/Combined Dataset/test/No Impairment/18 (44).jpg,2,2,0.37099925
+alzheimer/Combined Dataset/test/No Impairment/18 (46).jpg,2,2,0.387199
+alzheimer/Combined Dataset/test/No Impairment/18 (50).jpg,2,2,0.38978168
+alzheimer/Combined Dataset/test/No Impairment/18 (72).jpg,2,2,0.36919528
+alzheimer/Combined Dataset/test/No Impairment/18 (73).jpg,2,2,0.40201178
+alzheimer/Combined Dataset/test/No Impairment/18 (80).jpg,2,2,0.4052602
+alzheimer/Combined Dataset/test/No Impairment/18 (84).jpg,2,2,0.42506182
+alzheimer/Combined Dataset/test/No Impairment/18 (85).jpg,2,2,0.42154187
+alzheimer/Combined Dataset/test/No Impairment/18 (86).jpg,2,2,0.42227477
+alzheimer/Combined Dataset/test/No Impairment/18 (88).jpg,2,2,0.38518673
+alzheimer/Combined Dataset/test/No Impairment/18 (97).jpg,2,2,0.41106695
+alzheimer/Combined Dataset/test/No Impairment/19 (13).jpg,2,2,0.3884159
+alzheimer/Combined Dataset/test/No Impairment/19 (17).jpg,2,2,0.36905992
+alzheimer/Combined Dataset/test/No Impairment/19 (19).jpg,2,2,0.41993752
+alzheimer/Combined Dataset/test/No Impairment/19 (2).jpg,2,2,0.41639224
+alzheimer/Combined Dataset/test/No Impairment/19 (32).jpg,2,2,0.405661
+alzheimer/Combined Dataset/test/No Impairment/19 (36).jpg,2,2,0.3807292
+alzheimer/Combined Dataset/test/No Impairment/19 (43).jpg,2,2,0.37555823
+alzheimer/Combined Dataset/test/No Impairment/19 (45).jpg,2,2,0.41165355
+alzheimer/Combined Dataset/test/No Impairment/19 (49).jpg,2,2,0.41301066
+alzheimer/Combined Dataset/test/No Impairment/19 (5).jpg,2,2,0.40428796
+alzheimer/Combined Dataset/test/No Impairment/19 (54).jpg,2,2,0.40006712
+alzheimer/Combined Dataset/test/No Impairment/19 (56).jpg,2,2,0.4281981
+alzheimer/Combined Dataset/test/No Impairment/19 (57).jpg,2,2,0.40918425
+alzheimer/Combined Dataset/test/No Impairment/19 (58).jpg,2,2,0.4319429
+alzheimer/Combined Dataset/test/No Impairment/19 (59).jpg,2,2,0.3764497
+alzheimer/Combined Dataset/test/No Impairment/19 (6).jpg,2,2,0.4236167
+alzheimer/Combined Dataset/test/No Impairment/19 (65).jpg,2,2,0.37700424
+alzheimer/Combined Dataset/test/No Impairment/19 (7).jpg,2,2,0.40311596
+alzheimer/Combined Dataset/test/No Impairment/19 (77).jpg,2,2,0.42894188
+alzheimer/Combined Dataset/test/No Impairment/19 (8).jpg,2,2,0.4043281
+alzheimer/Combined Dataset/test/No Impairment/19 (81).jpg,2,2,0.42244953
+alzheimer/Combined Dataset/test/No Impairment/19 (82).jpg,2,2,0.40543285
+alzheimer/Combined Dataset/test/No Impairment/19 (84).jpg,2,2,0.4114583
+alzheimer/Combined Dataset/test/No Impairment/19 (88).jpg,2,2,0.39191973
+alzheimer/Combined Dataset/test/No Impairment/19 (9).jpg,2,2,0.41235772
+alzheimer/Combined Dataset/test/No Impairment/2 (100).jpg,2,2,0.3799197
+alzheimer/Combined Dataset/test/No Impairment/2 (11).jpg,2,2,0.40558138
+alzheimer/Combined Dataset/test/No Impairment/2 (15).jpg,2,2,0.3997293
+alzheimer/Combined Dataset/test/No Impairment/2 (18).jpg,2,2,0.36190525
+alzheimer/Combined Dataset/test/No Impairment/2 (19).jpg,2,2,0.37265348
+alzheimer/Combined Dataset/test/No Impairment/2 (22).jpg,2,2,0.42254412
+alzheimer/Combined Dataset/test/No Impairment/2 (30).jpg,2,2,0.39254096
+alzheimer/Combined Dataset/test/No Impairment/2 (42).jpg,2,2,0.36109823
+alzheimer/Combined Dataset/test/No Impairment/2 (48).jpg,2,2,0.39189634
+alzheimer/Combined Dataset/test/No Impairment/2 (53).jpg,2,2,0.41078782
+alzheimer/Combined Dataset/test/No Impairment/2 (54).jpg,2,2,0.37846103
+alzheimer/Combined Dataset/test/No Impairment/2 (61).jpg,2,2,0.40798762
+alzheimer/Combined Dataset/test/No Impairment/2 (64).jpg,2,2,0.37875888
+alzheimer/Combined Dataset/test/No Impairment/2 (69).jpg,2,2,0.37530023
+alzheimer/Combined Dataset/test/No Impairment/2 (79).jpg,2,2,0.3941849
+alzheimer/Combined Dataset/test/No Impairment/2 (80).jpg,2,2,0.3959356
+alzheimer/Combined Dataset/test/No Impairment/2 (85).jpg,2,2,0.38559443
+alzheimer/Combined Dataset/test/No Impairment/2 (90).jpg,2,2,0.37165055
+alzheimer/Combined Dataset/test/No Impairment/2 (95).jpg,2,2,0.41017494
+alzheimer/Combined Dataset/test/No Impairment/2 (96).jpg,2,2,0.42204338
+alzheimer/Combined Dataset/test/No Impairment/2.jpg,2,2,0.40351292
+alzheimer/Combined Dataset/test/No Impairment/20 (13).jpg,2,2,0.39089537
+alzheimer/Combined Dataset/test/No Impairment/20 (20).jpg,2,2,0.41924053
+alzheimer/Combined Dataset/test/No Impairment/20 (29).jpg,2,2,0.38646963
+alzheimer/Combined Dataset/test/No Impairment/20 (3).jpg,2,2,0.4238236
+alzheimer/Combined Dataset/test/No Impairment/20 (39).jpg,2,2,0.40736085
+alzheimer/Combined Dataset/test/No Impairment/20 (4).jpg,2,2,0.4186221
+alzheimer/Combined Dataset/test/No Impairment/20 (41).jpg,2,2,0.41051257
+alzheimer/Combined Dataset/test/No Impairment/20 (42).jpg,2,2,0.4061822
+alzheimer/Combined Dataset/test/No Impairment/20 (45).jpg,2,2,0.4198598
+alzheimer/Combined Dataset/test/No Impairment/20 (46).jpg,2,2,0.3813843
+alzheimer/Combined Dataset/test/No Impairment/20 (54).jpg,2,2,0.3807219
+alzheimer/Combined Dataset/test/No Impairment/20 (55).jpg,2,2,0.41552073
+alzheimer/Combined Dataset/test/No Impairment/20 (58).jpg,2,2,0.41223884
+alzheimer/Combined Dataset/test/No Impairment/20 (66).jpg,2,2,0.40009308
+alzheimer/Combined Dataset/test/No Impairment/20 (72).jpg,2,2,0.3887726
+alzheimer/Combined Dataset/test/No Impairment/20 (77).jpg,2,2,0.43614206
+alzheimer/Combined Dataset/test/No Impairment/20 (84).jpg,2,2,0.40674996
+alzheimer/Combined Dataset/test/No Impairment/21 (25).jpg,2,2,0.41526258
+alzheimer/Combined Dataset/test/No Impairment/21 (27).jpg,2,2,0.39421487
+alzheimer/Combined Dataset/test/No Impairment/21 (28).jpg,2,2,0.41631356
+alzheimer/Combined Dataset/test/No Impairment/21 (36).jpg,2,2,0.4105801
+alzheimer/Combined Dataset/test/No Impairment/21 (41).jpg,2,2,0.40289095
+alzheimer/Combined Dataset/test/No Impairment/21 (43).jpg,2,2,0.3904649
+alzheimer/Combined Dataset/test/No Impairment/21 (45).jpg,2,2,0.42213592
+alzheimer/Combined Dataset/test/No Impairment/21 (47).jpg,2,2,0.40059412
+alzheimer/Combined Dataset/test/No Impairment/21 (5).jpg,2,2,0.40492156
+alzheimer/Combined Dataset/test/No Impairment/21 (52).jpg,2,2,0.3984431
+alzheimer/Combined Dataset/test/No Impairment/21 (56).jpg,2,2,0.41240752
+alzheimer/Combined Dataset/test/No Impairment/21 (64).jpg,2,2,0.41547334
+alzheimer/Combined Dataset/test/No Impairment/21 (73).jpg,2,2,0.36285552
+alzheimer/Combined Dataset/test/No Impairment/21 (82).jpg,2,2,0.41910538
+alzheimer/Combined Dataset/test/No Impairment/21 (93).jpg,2,2,0.40861627
+alzheimer/Combined Dataset/test/No Impairment/21 (94).jpg,2,2,0.41040614
+alzheimer/Combined Dataset/test/No Impairment/21 (97).jpg,2,2,0.40421927
+alzheimer/Combined Dataset/test/No Impairment/22 (100).jpg,2,2,0.4276349
+alzheimer/Combined Dataset/test/No Impairment/22 (15).jpg,2,2,0.41182458
+alzheimer/Combined Dataset/test/No Impairment/22 (19).jpg,2,2,0.3932335
+alzheimer/Combined Dataset/test/No Impairment/22 (2).jpg,2,2,0.41694617
+alzheimer/Combined Dataset/test/No Impairment/22 (22).jpg,2,2,0.3864957
+alzheimer/Combined Dataset/test/No Impairment/22 (29).jpg,2,2,0.37976295
+alzheimer/Combined Dataset/test/No Impairment/22 (30).jpg,2,2,0.39774746
+alzheimer/Combined Dataset/test/No Impairment/22 (34).jpg,2,2,0.41522366
+alzheimer/Combined Dataset/test/No Impairment/22 (35).jpg,2,2,0.41058683
+alzheimer/Combined Dataset/test/No Impairment/22 (41).jpg,2,2,0.3881907
+alzheimer/Combined Dataset/test/No Impairment/22 (47).jpg,2,2,0.39918783
+alzheimer/Combined Dataset/test/No Impairment/22 (5).jpg,2,2,0.41269976
+alzheimer/Combined Dataset/test/No Impairment/22 (55).jpg,2,2,0.39785588
+alzheimer/Combined Dataset/test/No Impairment/22 (61).jpg,2,2,0.42639884
+alzheimer/Combined Dataset/test/No Impairment/22 (65).jpg,2,2,0.38420713
+alzheimer/Combined Dataset/test/No Impairment/22 (78).jpg,2,2,0.40886444
+alzheimer/Combined Dataset/test/No Impairment/22 (8).jpg,2,2,0.4129772
+alzheimer/Combined Dataset/test/No Impairment/22 (85).jpg,2,2,0.41100645
+alzheimer/Combined Dataset/test/No Impairment/22 (86).jpg,2,2,0.41142008
+alzheimer/Combined Dataset/test/No Impairment/22 (90).jpg,2,2,0.37731272
+alzheimer/Combined Dataset/test/No Impairment/22 (96).jpg,2,2,0.4056328
+alzheimer/Combined Dataset/test/No Impairment/22 (99).jpg,2,2,0.35902047
+alzheimer/Combined Dataset/test/No Impairment/23 (19).jpg,2,2,0.4077866
+alzheimer/Combined Dataset/test/No Impairment/23 (20).jpg,2,2,0.42476404
+alzheimer/Combined Dataset/test/No Impairment/23 (32).jpg,2,2,0.4066289
+alzheimer/Combined Dataset/test/No Impairment/23 (4).jpg,2,2,0.40721676
+alzheimer/Combined Dataset/test/No Impairment/23 (40).jpg,2,2,0.37154543
+alzheimer/Combined Dataset/test/No Impairment/23 (51).jpg,2,2,0.3865773
+alzheimer/Combined Dataset/test/No Impairment/23 (65).jpg,2,2,0.38558564
+alzheimer/Combined Dataset/test/No Impairment/23 (73).jpg,2,2,0.36480302
+alzheimer/Combined Dataset/test/No Impairment/23 (74).jpg,2,2,0.40555802
+alzheimer/Combined Dataset/test/No Impairment/23 (76).jpg,2,2,0.4260504
+alzheimer/Combined Dataset/test/No Impairment/23 (81).jpg,2,2,0.3967838
+alzheimer/Combined Dataset/test/No Impairment/23 (85).jpg,2,2,0.41310516
+alzheimer/Combined Dataset/test/No Impairment/23 (86).jpg,2,2,0.40997317
+alzheimer/Combined Dataset/test/No Impairment/23 (87).jpg,2,2,0.39277714
+alzheimer/Combined Dataset/test/No Impairment/23 (9).jpg,2,2,0.3832476
+alzheimer/Combined Dataset/test/No Impairment/23 (91).jpg,2,2,0.3858473
+alzheimer/Combined Dataset/test/No Impairment/23 (92).jpg,2,2,0.38018522
+alzheimer/Combined Dataset/test/No Impairment/24 (12).jpg,2,2,0.4136285
+alzheimer/Combined Dataset/test/No Impairment/24 (13).jpg,2,2,0.39924955
+alzheimer/Combined Dataset/test/No Impairment/24 (14).jpg,2,2,0.39974478
+alzheimer/Combined Dataset/test/No Impairment/24 (17).jpg,2,2,0.39248666
+alzheimer/Combined Dataset/test/No Impairment/24 (18).jpg,2,2,0.39996183
+alzheimer/Combined Dataset/test/No Impairment/24 (25).jpg,2,2,0.39544916
+alzheimer/Combined Dataset/test/No Impairment/24 (31).jpg,2,2,0.3915592
+alzheimer/Combined Dataset/test/No Impairment/24 (32).jpg,2,2,0.4088004
+alzheimer/Combined Dataset/test/No Impairment/24 (36).jpg,2,2,0.41202733
+alzheimer/Combined Dataset/test/No Impairment/24 (38).jpg,2,2,0.41032115
+alzheimer/Combined Dataset/test/No Impairment/24 (4).jpg,2,2,0.4022249
+alzheimer/Combined Dataset/test/No Impairment/24 (41).jpg,2,2,0.3755648
+alzheimer/Combined Dataset/test/No Impairment/24 (43).jpg,2,2,0.4064026
+alzheimer/Combined Dataset/test/No Impairment/24 (69).jpg,2,2,0.39127803
+alzheimer/Combined Dataset/test/No Impairment/24 (7).jpg,2,2,0.3957633
+alzheimer/Combined Dataset/test/No Impairment/24 (72).jpg,2,2,0.40512973
+alzheimer/Combined Dataset/test/No Impairment/24 (82).jpg,2,2,0.4159008
+alzheimer/Combined Dataset/test/No Impairment/25 (100).jpg,2,2,0.42327166
+alzheimer/Combined Dataset/test/No Impairment/25 (11).jpg,2,2,0.4112408
+alzheimer/Combined Dataset/test/No Impairment/25 (13).jpg,2,2,0.38952863
+alzheimer/Combined Dataset/test/No Impairment/25 (16).jpg,2,2,0.40763357
+alzheimer/Combined Dataset/test/No Impairment/25 (29).jpg,2,2,0.37402076
+alzheimer/Combined Dataset/test/No Impairment/25 (30).jpg,2,2,0.37878567
+alzheimer/Combined Dataset/test/No Impairment/25 (31).jpg,2,2,0.38607952
+alzheimer/Combined Dataset/test/No Impairment/25 (36).jpg,2,2,0.3921283
+alzheimer/Combined Dataset/test/No Impairment/25 (38).jpg,2,2,0.41281378
+alzheimer/Combined Dataset/test/No Impairment/25 (49).jpg,2,2,0.39890936
+alzheimer/Combined Dataset/test/No Impairment/25 (5).jpg,2,2,0.41681314
+alzheimer/Combined Dataset/test/No Impairment/25 (53).jpg,2,2,0.4193837
+alzheimer/Combined Dataset/test/No Impairment/25 (56).jpg,2,2,0.41000772
+alzheimer/Combined Dataset/test/No Impairment/25 (57).jpg,2,2,0.3918171
+alzheimer/Combined Dataset/test/No Impairment/25 (59).jpg,2,2,0.39714065
+alzheimer/Combined Dataset/test/No Impairment/25 (63).jpg,2,2,0.41381153
+alzheimer/Combined Dataset/test/No Impairment/25 (70).jpg,2,2,0.3987212
+alzheimer/Combined Dataset/test/No Impairment/25 (74).jpg,2,2,0.4062134
+alzheimer/Combined Dataset/test/No Impairment/25 (76).jpg,2,2,0.39519134
+alzheimer/Combined Dataset/test/No Impairment/25 (78).jpg,2,2,0.3827437
+alzheimer/Combined Dataset/test/No Impairment/25 (84).jpg,2,2,0.41518238
+alzheimer/Combined Dataset/test/No Impairment/25 (85).jpg,2,2,0.4144643
+alzheimer/Combined Dataset/test/No Impairment/25 (86).jpg,2,2,0.42201832
+alzheimer/Combined Dataset/test/No Impairment/25 (87).jpg,2,2,0.4088879
+alzheimer/Combined Dataset/test/No Impairment/25 (9).jpg,2,2,0.37384945
+alzheimer/Combined Dataset/test/No Impairment/26 (100).jpg,2,2,0.38245952
+alzheimer/Combined Dataset/test/No Impairment/26 (13).jpg,2,2,0.39370105
+alzheimer/Combined Dataset/test/No Impairment/26 (14).jpg,2,2,0.38431144
+alzheimer/Combined Dataset/test/No Impairment/26 (27).jpg,2,2,0.39445665
+alzheimer/Combined Dataset/test/No Impairment/26 (29).jpg,2,2,0.3781389
+alzheimer/Combined Dataset/test/No Impairment/26 (37).jpg,2,2,0.37901717
+alzheimer/Combined Dataset/test/No Impairment/26 (40).jpg,2,2,0.3729954
+alzheimer/Combined Dataset/test/No Impairment/26 (51).jpg,2,2,0.41969603
+alzheimer/Combined Dataset/test/No Impairment/26 (55).jpg,2,2,0.40187976
+alzheimer/Combined Dataset/test/No Impairment/26 (61).jpg,2,2,0.408756
+alzheimer/Combined Dataset/test/No Impairment/26 (68).jpg,2,2,0.399629
+alzheimer/Combined Dataset/test/No Impairment/26 (80).jpg,2,2,0.37538388
+alzheimer/Combined Dataset/test/No Impairment/26 (81).jpg,2,2,0.39916906
+alzheimer/Combined Dataset/test/No Impairment/26 (83).jpg,2,2,0.40660632
+alzheimer/Combined Dataset/test/No Impairment/26 (9).jpg,2,2,0.3762685
+alzheimer/Combined Dataset/test/No Impairment/26 (93).jpg,2,2,0.3960274
+alzheimer/Combined Dataset/test/No Impairment/26 (99).jpg,2,2,0.38976085
+alzheimer/Combined Dataset/test/No Impairment/27 (16).jpg,2,2,0.41491255
+alzheimer/Combined Dataset/test/No Impairment/27 (20).jpg,2,2,0.39481822
+alzheimer/Combined Dataset/test/No Impairment/27 (24).jpg,2,2,0.38398167
+alzheimer/Combined Dataset/test/No Impairment/27 (29).jpg,2,2,0.39710322
+alzheimer/Combined Dataset/test/No Impairment/27 (32).jpg,2,2,0.410317
+alzheimer/Combined Dataset/test/No Impairment/27 (34).jpg,2,2,0.40593475
+alzheimer/Combined Dataset/test/No Impairment/27 (38).jpg,2,2,0.39400584
+alzheimer/Combined Dataset/test/No Impairment/27 (48).jpg,2,2,0.39651746
+alzheimer/Combined Dataset/test/No Impairment/27 (5).jpg,2,2,0.41418573
+alzheimer/Combined Dataset/test/No Impairment/27 (66).jpg,2,2,0.40431705
+alzheimer/Combined Dataset/test/No Impairment/27 (67).jpg,2,2,0.4046856
+alzheimer/Combined Dataset/test/No Impairment/27 (7).jpg,2,2,0.40012953
+alzheimer/Combined Dataset/test/No Impairment/27 (70).jpg,2,2,0.4021847
+alzheimer/Combined Dataset/test/No Impairment/27 (72).jpg,2,2,0.38356593
+alzheimer/Combined Dataset/test/No Impairment/27 (74).jpg,2,2,0.40102574
+alzheimer/Combined Dataset/test/No Impairment/27 (82).jpg,2,2,0.3795873
+alzheimer/Combined Dataset/test/No Impairment/27 (83).jpg,2,2,0.4040746
+alzheimer/Combined Dataset/test/No Impairment/27 (89).jpg,2,2,0.37045896
+alzheimer/Combined Dataset/test/No Impairment/27 (92).jpg,2,2,0.38509175
+alzheimer/Combined Dataset/test/No Impairment/27 (97).jpg,2,2,0.41893613
+alzheimer/Combined Dataset/test/No Impairment/28 (12).jpg,2,2,0.36920002
+alzheimer/Combined Dataset/test/No Impairment/28 (14).jpg,2,2,0.41795427
+alzheimer/Combined Dataset/test/No Impairment/28 (16).jpg,2,2,0.4106399
+alzheimer/Combined Dataset/test/No Impairment/28 (21).jpg,2,2,0.41061085
+alzheimer/Combined Dataset/test/No Impairment/28 (25).jpg,2,2,0.40776813
+alzheimer/Combined Dataset/test/No Impairment/28 (27).jpg,2,2,0.38072067
+alzheimer/Combined Dataset/test/No Impairment/28 (31).jpg,2,2,0.396831
+alzheimer/Combined Dataset/test/No Impairment/28 (32).jpg,2,2,0.40879363
+alzheimer/Combined Dataset/test/No Impairment/28 (33).jpg,2,2,0.37828135
+alzheimer/Combined Dataset/test/No Impairment/28 (38).jpg,2,2,0.39188105
+alzheimer/Combined Dataset/test/No Impairment/28 (39).jpg,2,2,0.40055034
+alzheimer/Combined Dataset/test/No Impairment/28 (42).jpg,2,2,0.3758446
+alzheimer/Combined Dataset/test/No Impairment/28 (53).jpg,2,2,0.36992902
+alzheimer/Combined Dataset/test/No Impairment/28 (59).jpg,2,2,0.39269522
+alzheimer/Combined Dataset/test/No Impairment/28 (60).jpg,2,2,0.404431
+alzheimer/Combined Dataset/test/No Impairment/28 (64).jpg,2,2,0.3997369
+alzheimer/Combined Dataset/test/No Impairment/28 (72).jpg,2,3,0.37600997
+alzheimer/Combined Dataset/test/No Impairment/28 (73).jpg,2,2,0.37136546
+alzheimer/Combined Dataset/test/No Impairment/28 (80).jpg,2,2,0.39253306
+alzheimer/Combined Dataset/test/No Impairment/29 (100).jpg,2,2,0.4155539
+alzheimer/Combined Dataset/test/No Impairment/29 (14).jpg,2,2,0.41385308
+alzheimer/Combined Dataset/test/No Impairment/29 (15).jpg,2,2,0.35765466
+alzheimer/Combined Dataset/test/No Impairment/29 (16).jpg,2,2,0.4039519
+alzheimer/Combined Dataset/test/No Impairment/29 (19).jpg,2,2,0.41812906
+alzheimer/Combined Dataset/test/No Impairment/29 (20).jpg,2,2,0.39761323
+alzheimer/Combined Dataset/test/No Impairment/29 (29).jpg,2,2,0.3947037
+alzheimer/Combined Dataset/test/No Impairment/29 (41).jpg,2,2,0.37990406
+alzheimer/Combined Dataset/test/No Impairment/29 (42).jpg,2,2,0.37281415
+alzheimer/Combined Dataset/test/No Impairment/29 (63).jpg,2,2,0.39103115
+alzheimer/Combined Dataset/test/No Impairment/29 (64).jpg,2,2,0.39304647
+alzheimer/Combined Dataset/test/No Impairment/29 (67).jpg,2,2,0.38855222
+alzheimer/Combined Dataset/test/No Impairment/29 (72).jpg,2,3,0.3823424
+alzheimer/Combined Dataset/test/No Impairment/29 (76).jpg,2,2,0.40998423
+alzheimer/Combined Dataset/test/No Impairment/29 (78).jpg,2,2,0.3939613
+alzheimer/Combined Dataset/test/No Impairment/29 (79).jpg,2,2,0.4091114
+alzheimer/Combined Dataset/test/No Impairment/29 (83).jpg,2,2,0.39530042
+alzheimer/Combined Dataset/test/No Impairment/29 (88).jpg,2,2,0.39841095
+alzheimer/Combined Dataset/test/No Impairment/29 (99).jpg,2,2,0.36021712
+alzheimer/Combined Dataset/test/No Impairment/3 (12).jpg,2,2,0.38994417
+alzheimer/Combined Dataset/test/No Impairment/3 (13).jpg,2,2,0.42426082
+alzheimer/Combined Dataset/test/No Impairment/3 (2).jpg,2,2,0.41085273
+alzheimer/Combined Dataset/test/No Impairment/3 (20).jpg,2,2,0.39098194
+alzheimer/Combined Dataset/test/No Impairment/3 (32).jpg,2,2,0.36765695
+alzheimer/Combined Dataset/test/No Impairment/3 (35).jpg,2,2,0.4132643
+alzheimer/Combined Dataset/test/No Impairment/3 (4).jpg,2,2,0.39363024
+alzheimer/Combined Dataset/test/No Impairment/3 (40).jpg,2,2,0.40953085
+alzheimer/Combined Dataset/test/No Impairment/3 (42).jpg,2,2,0.3860236
+alzheimer/Combined Dataset/test/No Impairment/3 (43).jpg,2,2,0.40073225
+alzheimer/Combined Dataset/test/No Impairment/3 (53).jpg,2,2,0.41458052
+alzheimer/Combined Dataset/test/No Impairment/3 (58).jpg,2,2,0.40140986
+alzheimer/Combined Dataset/test/No Impairment/3 (59).jpg,2,2,0.36686146
+alzheimer/Combined Dataset/test/No Impairment/3 (60).jpg,2,2,0.38647598
+alzheimer/Combined Dataset/test/No Impairment/3 (71).jpg,2,2,0.39339128
+alzheimer/Combined Dataset/test/No Impairment/3 (78).jpg,2,2,0.39187497
+alzheimer/Combined Dataset/test/No Impairment/3 (8).jpg,2,2,0.39314362
+alzheimer/Combined Dataset/test/No Impairment/3 (81).jpg,2,2,0.39597622
+alzheimer/Combined Dataset/test/No Impairment/30 (100).jpg,2,2,0.40656686
+alzheimer/Combined Dataset/test/No Impairment/30 (11).jpg,2,2,0.41667682
+alzheimer/Combined Dataset/test/No Impairment/30 (18).jpg,2,2,0.35002768
+alzheimer/Combined Dataset/test/No Impairment/30 (28).jpg,2,2,0.40171385
+alzheimer/Combined Dataset/test/No Impairment/30 (29).jpg,2,2,0.38483253
+alzheimer/Combined Dataset/test/No Impairment/30 (44).jpg,2,2,0.41693634
+alzheimer/Combined Dataset/test/No Impairment/30 (46).jpg,2,2,0.4071322
+alzheimer/Combined Dataset/test/No Impairment/30 (50).jpg,2,2,0.36255294
+alzheimer/Combined Dataset/test/No Impairment/30 (51).jpg,2,2,0.3586485
+alzheimer/Combined Dataset/test/No Impairment/30 (58).jpg,2,2,0.3812135
+alzheimer/Combined Dataset/test/No Impairment/30 (6).jpg,2,2,0.404462
+alzheimer/Combined Dataset/test/No Impairment/30 (61).jpg,2,2,0.38650054
+alzheimer/Combined Dataset/test/No Impairment/30 (64).jpg,2,2,0.40504926
+alzheimer/Combined Dataset/test/No Impairment/30 (70).jpg,2,2,0.4133952
+alzheimer/Combined Dataset/test/No Impairment/30 (75).jpg,2,2,0.37488058
+alzheimer/Combined Dataset/test/No Impairment/30 (82).jpg,2,2,0.37984958
+alzheimer/Combined Dataset/test/No Impairment/30 (90).jpg,2,2,0.39114028
+alzheimer/Combined Dataset/test/No Impairment/31 (12).jpg,2,2,0.36194867
+alzheimer/Combined Dataset/test/No Impairment/31 (15).jpg,2,2,0.37665746
+alzheimer/Combined Dataset/test/No Impairment/31 (16).jpg,2,2,0.37638512
+alzheimer/Combined Dataset/test/No Impairment/31 (18).jpg,2,2,0.35424665
+alzheimer/Combined Dataset/test/No Impairment/31 (20).jpg,2,2,0.3852799
+alzheimer/Combined Dataset/test/No Impairment/31 (21).jpg,2,2,0.37392032
+alzheimer/Combined Dataset/test/No Impairment/31 (25).jpg,2,2,0.3578934
+alzheimer/Combined Dataset/test/No Impairment/31 (32).jpg,2,2,0.41218558
+alzheimer/Combined Dataset/test/No Impairment/31 (4).jpg,2,2,0.40401015
+alzheimer/Combined Dataset/test/No Impairment/31 (40).jpg,2,2,0.382825
+alzheimer/Combined Dataset/test/No Impairment/31 (42).jpg,2,2,0.3691523
+alzheimer/Combined Dataset/test/No Impairment/31 (46).jpg,2,2,0.40664923
+alzheimer/Combined Dataset/test/No Impairment/31 (49).jpg,2,2,0.3879544
+alzheimer/Combined Dataset/test/No Impairment/31 (6).jpg,2,2,0.41089147
+alzheimer/Combined Dataset/test/No Impairment/31 (61).jpg,2,2,0.3968526
+alzheimer/Combined Dataset/test/No Impairment/31 (67).jpg,2,2,0.3750778
+alzheimer/Combined Dataset/test/No Impairment/31 (68).jpg,2,2,0.38166466
+alzheimer/Combined Dataset/test/No Impairment/31 (71).jpg,2,2,0.39951518
+alzheimer/Combined Dataset/test/No Impairment/31 (72).jpg,2,2,0.40805933
+alzheimer/Combined Dataset/test/No Impairment/31 (73).jpg,2,2,0.35821587
+alzheimer/Combined Dataset/test/No Impairment/31 (74).jpg,2,2,0.36142644
+alzheimer/Combined Dataset/test/No Impairment/31 (80).jpg,2,2,0.38540787
+alzheimer/Combined Dataset/test/No Impairment/31 (82).jpg,2,2,0.3707371
+alzheimer/Combined Dataset/test/No Impairment/31 (83).jpg,2,2,0.4072615
+alzheimer/Combined Dataset/test/No Impairment/31 (88).jpg,2,2,0.39935535
+alzheimer/Combined Dataset/test/No Impairment/31 (92).jpg,2,2,0.36374134
+alzheimer/Combined Dataset/test/No Impairment/31 (96).jpg,2,2,0.4005672
+alzheimer/Combined Dataset/test/No Impairment/31 (97).jpg,2,2,0.41516566
+alzheimer/Combined Dataset/test/No Impairment/31 (99).jpg,2,2,0.35937694
+alzheimer/Combined Dataset/test/No Impairment/32 (12).jpg,2,2,0.37666795
+alzheimer/Combined Dataset/test/No Impairment/32 (2).jpg,2,2,0.38543144
+alzheimer/Combined Dataset/test/No Impairment/32 (20).jpg,2,2,0.3735662
+alzheimer/Combined Dataset/test/No Impairment/32 (22).jpg,2,2,0.3975489
+alzheimer/Combined Dataset/test/No Impairment/32 (23).jpg,2,2,0.38091558
+alzheimer/Combined Dataset/test/No Impairment/32 (32).jpg,2,2,0.40249038
+alzheimer/Combined Dataset/test/No Impairment/32 (36).jpg,2,2,0.40297022
+alzheimer/Combined Dataset/test/No Impairment/32 (39).jpg,2,2,0.3879172
+alzheimer/Combined Dataset/test/No Impairment/32 (41).jpg,2,2,0.3632417
+alzheimer/Combined Dataset/test/No Impairment/32 (45).jpg,2,2,0.3448387
+alzheimer/Combined Dataset/test/No Impairment/32 (5).jpg,2,2,0.3594388
+alzheimer/Combined Dataset/test/No Impairment/32 (50).jpg,2,2,0.34481695
+alzheimer/Combined Dataset/test/No Impairment/32 (52).jpg,2,2,0.37353265
+alzheimer/Combined Dataset/test/No Impairment/32 (59).jpg,2,2,0.3724051
+alzheimer/Combined Dataset/test/No Impairment/32 (62).jpg,2,2,0.3859478
+alzheimer/Combined Dataset/test/No Impairment/32 (63).jpg,2,2,0.39456636
+alzheimer/Combined Dataset/test/No Impairment/32 (65).jpg,2,2,0.374159
+alzheimer/Combined Dataset/test/No Impairment/32 (66).jpg,2,2,0.3972663
+alzheimer/Combined Dataset/test/No Impairment/32 (8).jpg,2,2,0.4150794
+alzheimer/Combined Dataset/test/No Impairment/32 (83).jpg,2,2,0.38747352
+alzheimer/Combined Dataset/test/No Impairment/32 (90).jpg,2,2,0.34019518
+alzheimer/Combined Dataset/test/No Impairment/32 (91).jpg,2,2,0.38298082
+alzheimer/Combined Dataset/test/No Impairment/32 (92).jpg,2,2,0.368459
+alzheimer/Combined Dataset/test/No Impairment/32 (94).jpg,2,2,0.37816775
+alzheimer/Combined Dataset/test/No Impairment/4 (20).jpg,2,2,0.40426153
+alzheimer/Combined Dataset/test/No Impairment/4 (30).jpg,2,2,0.3800345
+alzheimer/Combined Dataset/test/No Impairment/4 (32).jpg,2,2,0.38269868
+alzheimer/Combined Dataset/test/No Impairment/4 (33).jpg,2,2,0.38158432
+alzheimer/Combined Dataset/test/No Impairment/4 (35).jpg,2,2,0.40775988
+alzheimer/Combined Dataset/test/No Impairment/4 (37).jpg,2,2,0.41345987
+alzheimer/Combined Dataset/test/No Impairment/4 (44).jpg,2,2,0.40842065
+alzheimer/Combined Dataset/test/No Impairment/4 (51).jpg,2,2,0.3852062
+alzheimer/Combined Dataset/test/No Impairment/4 (52).jpg,2,2,0.35601297
+alzheimer/Combined Dataset/test/No Impairment/4 (53).jpg,2,2,0.409433
+alzheimer/Combined Dataset/test/No Impairment/4 (55).jpg,2,2,0.37077534
+alzheimer/Combined Dataset/test/No Impairment/4 (57).jpg,2,2,0.39053407
+alzheimer/Combined Dataset/test/No Impairment/4 (67).jpg,2,2,0.40284076
+alzheimer/Combined Dataset/test/No Impairment/4 (69).jpg,2,2,0.37026757
+alzheimer/Combined Dataset/test/No Impairment/4 (73).jpg,2,2,0.39949262
+alzheimer/Combined Dataset/test/No Impairment/4 (76).jpg,2,2,0.40497136
+alzheimer/Combined Dataset/test/No Impairment/4 (77).jpg,2,2,0.39289242
+alzheimer/Combined Dataset/test/No Impairment/4 (8).jpg,2,2,0.40189207
+alzheimer/Combined Dataset/test/No Impairment/4 (80).jpg,2,2,0.37836567
+alzheimer/Combined Dataset/test/No Impairment/4 (87).jpg,2,2,0.39180323
+alzheimer/Combined Dataset/test/No Impairment/4 (90).jpg,2,2,0.37828562
+alzheimer/Combined Dataset/test/No Impairment/4 (93).jpg,2,2,0.40943643
+alzheimer/Combined Dataset/test/No Impairment/4 (97).jpg,2,2,0.39300334
+alzheimer/Combined Dataset/test/No Impairment/4.jpg,2,2,0.38670206
+alzheimer/Combined Dataset/test/No Impairment/5 (23).jpg,2,2,0.37101975
+alzheimer/Combined Dataset/test/No Impairment/5 (24).jpg,2,2,0.39470586
+alzheimer/Combined Dataset/test/No Impairment/5 (25).jpg,2,2,0.41739312
+alzheimer/Combined Dataset/test/No Impairment/5 (30).jpg,2,2,0.37421852
+alzheimer/Combined Dataset/test/No Impairment/5 (31).jpg,2,2,0.38758203
+alzheimer/Combined Dataset/test/No Impairment/5 (38).jpg,2,2,0.40831828
+alzheimer/Combined Dataset/test/No Impairment/5 (39).jpg,2,2,0.41040996
+alzheimer/Combined Dataset/test/No Impairment/5 (41).jpg,2,2,0.38696977
+alzheimer/Combined Dataset/test/No Impairment/5 (45).jpg,2,2,0.36441576
+alzheimer/Combined Dataset/test/No Impairment/5 (48).jpg,2,2,0.40647146
+alzheimer/Combined Dataset/test/No Impairment/5 (5).jpg,2,2,0.3906457
+alzheimer/Combined Dataset/test/No Impairment/5 (52).jpg,2,2,0.36256877
+alzheimer/Combined Dataset/test/No Impairment/5 (54).jpg,2,2,0.3896001
+alzheimer/Combined Dataset/test/No Impairment/5 (55).jpg,2,2,0.37151235
+alzheimer/Combined Dataset/test/No Impairment/5 (56).jpg,2,2,0.41075006
+alzheimer/Combined Dataset/test/No Impairment/5 (60).jpg,2,2,0.3976607
+alzheimer/Combined Dataset/test/No Impairment/5 (63).jpg,2,2,0.4195052
+alzheimer/Combined Dataset/test/No Impairment/5 (68).jpg,2,2,0.3978188
+alzheimer/Combined Dataset/test/No Impairment/5 (74).jpg,2,2,0.41712722
+alzheimer/Combined Dataset/test/No Impairment/5 (80).jpg,2,3,0.38185006
+alzheimer/Combined Dataset/test/No Impairment/5 (85).jpg,2,2,0.37569335
+alzheimer/Combined Dataset/test/No Impairment/5 (86).jpg,2,2,0.39278564
+alzheimer/Combined Dataset/test/No Impairment/6 (13).jpg,2,2,0.40085205
+alzheimer/Combined Dataset/test/No Impairment/6 (16).jpg,2,2,0.40602267
+alzheimer/Combined Dataset/test/No Impairment/6 (17).jpg,2,2,0.36119118
+alzheimer/Combined Dataset/test/No Impairment/6 (25).jpg,2,2,0.42105842
+alzheimer/Combined Dataset/test/No Impairment/6 (40).jpg,2,2,0.40522206
+alzheimer/Combined Dataset/test/No Impairment/6 (43).jpg,2,2,0.39163893
+alzheimer/Combined Dataset/test/No Impairment/6 (45).jpg,2,2,0.35796142
+alzheimer/Combined Dataset/test/No Impairment/6 (61).jpg,2,2,0.3915544
+alzheimer/Combined Dataset/test/No Impairment/6 (66).jpg,2,2,0.4041842
+alzheimer/Combined Dataset/test/No Impairment/6 (7).jpg,2,2,0.40799984
+alzheimer/Combined Dataset/test/No Impairment/6 (78).jpg,2,2,0.4086897
+alzheimer/Combined Dataset/test/No Impairment/6 (80).jpg,2,2,0.40038273
+alzheimer/Combined Dataset/test/No Impairment/6 (81).jpg,2,2,0.4117608
+alzheimer/Combined Dataset/test/No Impairment/6 (82).jpg,2,2,0.42688844
+alzheimer/Combined Dataset/test/No Impairment/6 (92).jpg,2,2,0.39595973
+alzheimer/Combined Dataset/test/No Impairment/7 (17).jpg,2,2,0.33121794
+alzheimer/Combined Dataset/test/No Impairment/7 (30).jpg,2,2,0.3983691
+alzheimer/Combined Dataset/test/No Impairment/7 (34).jpg,2,2,0.4081291
+alzheimer/Combined Dataset/test/No Impairment/7 (40).jpg,2,2,0.38952577
+alzheimer/Combined Dataset/test/No Impairment/7 (46).jpg,2,2,0.41984925
+alzheimer/Combined Dataset/test/No Impairment/7 (54).jpg,2,2,0.40775898
+alzheimer/Combined Dataset/test/No Impairment/7 (64).jpg,2,2,0.3974463
+alzheimer/Combined Dataset/test/No Impairment/7 (72).jpg,2,2,0.36243314
+alzheimer/Combined Dataset/test/No Impairment/7 (74).jpg,2,2,0.41122428
+alzheimer/Combined Dataset/test/No Impairment/7 (77).jpg,2,2,0.41020676
+alzheimer/Combined Dataset/test/No Impairment/7 (89).jpg,2,2,0.41759086
+alzheimer/Combined Dataset/test/No Impairment/7 (95).jpg,2,2,0.41511917
+alzheimer/Combined Dataset/test/No Impairment/8 (12).jpg,2,2,0.39609087
+alzheimer/Combined Dataset/test/No Impairment/8 (18).jpg,2,2,0.40306908
+alzheimer/Combined Dataset/test/No Impairment/8 (23).jpg,2,2,0.38761085
+alzheimer/Combined Dataset/test/No Impairment/8 (26).jpg,2,2,0.41865757
+alzheimer/Combined Dataset/test/No Impairment/8 (30).jpg,2,2,0.4378409
+alzheimer/Combined Dataset/test/No Impairment/8 (41).jpg,2,2,0.39653704
+alzheimer/Combined Dataset/test/No Impairment/8 (45).jpg,2,2,0.41461104
+alzheimer/Combined Dataset/test/No Impairment/8 (47).jpg,2,2,0.3918187
+alzheimer/Combined Dataset/test/No Impairment/8 (59).jpg,2,2,0.3957829
+alzheimer/Combined Dataset/test/No Impairment/8 (78).jpg,2,2,0.40843552
+alzheimer/Combined Dataset/test/No Impairment/8 (80).jpg,2,2,0.3940348
+alzheimer/Combined Dataset/test/No Impairment/8 (84).jpg,2,2,0.40940064
+alzheimer/Combined Dataset/test/No Impairment/8 (88).jpg,2,2,0.39451507
+alzheimer/Combined Dataset/test/No Impairment/8 (9).jpg,2,2,0.37510493
+alzheimer/Combined Dataset/test/No Impairment/9 (11).jpg,2,2,0.41385472
+alzheimer/Combined Dataset/test/No Impairment/9 (16).jpg,2,2,0.42716837
+alzheimer/Combined Dataset/test/No Impairment/9 (17).jpg,2,2,0.39301595
+alzheimer/Combined Dataset/test/No Impairment/9 (19).jpg,2,2,0.4178463
+alzheimer/Combined Dataset/test/No Impairment/9 (20).jpg,2,2,0.4029424
+alzheimer/Combined Dataset/test/No Impairment/9 (28).jpg,2,2,0.4241826
+alzheimer/Combined Dataset/test/No Impairment/9 (39).jpg,2,2,0.388914
+alzheimer/Combined Dataset/test/No Impairment/9 (5).jpg,2,2,0.41591182
+alzheimer/Combined Dataset/test/No Impairment/9 (50).jpg,2,2,0.4178586
+alzheimer/Combined Dataset/test/No Impairment/9 (57).jpg,2,2,0.4132762
+alzheimer/Combined Dataset/test/No Impairment/9 (60).jpg,2,2,0.42095727
+alzheimer/Combined Dataset/test/No Impairment/9 (62).jpg,2,2,0.38285798
+alzheimer/Combined Dataset/test/No Impairment/9 (66).jpg,2,2,0.3975353
+alzheimer/Combined Dataset/test/No Impairment/9 (69).jpg,2,2,0.4065042
+alzheimer/Combined Dataset/test/No Impairment/9 (7).jpg,2,2,0.4174047
+alzheimer/Combined Dataset/test/No Impairment/9 (70).jpg,2,2,0.39542606
+alzheimer/Combined Dataset/test/No Impairment/9 (71).jpg,2,2,0.4028468
+alzheimer/Combined Dataset/test/No Impairment/9 (75).jpg,2,2,0.39263535
+alzheimer/Combined Dataset/test/No Impairment/9 (76).jpg,2,2,0.41366997
+alzheimer/Combined Dataset/test/No Impairment/9 (77).jpg,2,2,0.43144363
+alzheimer/Combined Dataset/test/No Impairment/9 (8).jpg,2,2,0.39037502
+alzheimer/Combined Dataset/test/No Impairment/9 (87).jpg,2,2,0.42025197
+alzheimer/Combined Dataset/test/No Impairment/9 (9).jpg,2,2,0.35577244
+alzheimer/Combined Dataset/test/No Impairment/9 (93).jpg,2,2,0.38938475
+alzheimer/Combined Dataset/test/No Impairment/9 (95).jpg,2,2,0.42086554
+alzheimer/Combined Dataset/test/Very Mild Impairment/1 (10).jpg,3,3,0.38318175
+alzheimer/Combined Dataset/test/Very Mild Impairment/1 (13).jpg,3,3,0.37959218
+alzheimer/Combined Dataset/test/Very Mild Impairment/1 (17).jpg,3,3,0.39701796
+alzheimer/Combined Dataset/test/Very Mild Impairment/1 (2).jpg,3,3,0.347739
+alzheimer/Combined Dataset/test/Very Mild Impairment/1 (21).jpg,3,3,0.39966065
+alzheimer/Combined Dataset/test/Very Mild Impairment/1 (22).jpg,3,3,0.3808681
+alzheimer/Combined Dataset/test/Very Mild Impairment/1 (24).jpg,3,3,0.36090976
+alzheimer/Combined Dataset/test/Very Mild Impairment/1 (35).jpg,3,2,0.37108713
+alzheimer/Combined Dataset/test/Very Mild Impairment/1 (37).jpg,3,3,0.34183156
+alzheimer/Combined Dataset/test/Very Mild Impairment/1 (4).jpg,3,3,0.35817173
+alzheimer/Combined Dataset/test/Very Mild Impairment/1 (41).jpg,3,3,0.3533309
+alzheimer/Combined Dataset/test/Very Mild Impairment/1 (45).jpg,3,3,0.35476974
+alzheimer/Combined Dataset/test/Very Mild Impairment/1 (51).jpg,3,3,0.36390576
+alzheimer/Combined Dataset/test/Very Mild Impairment/1 (52).jpg,3,3,0.34386536
+alzheimer/Combined Dataset/test/Very Mild Impairment/1 (59).jpg,3,3,0.34693885
+alzheimer/Combined Dataset/test/Very Mild Impairment/1 (8).jpg,3,3,0.3754499
+alzheimer/Combined Dataset/test/Very Mild Impairment/1 (9).jpg,3,3,0.3803697
+alzheimer/Combined Dataset/test/Very Mild Impairment/10 (16).jpg,3,3,0.37875974
+alzheimer/Combined Dataset/test/Very Mild Impairment/10 (20).jpg,3,3,0.3723471
+alzheimer/Combined Dataset/test/Very Mild Impairment/10 (21).jpg,3,3,0.41571692
+alzheimer/Combined Dataset/test/Very Mild Impairment/10 (24).jpg,3,3,0.39354846
+alzheimer/Combined Dataset/test/Very Mild Impairment/10 (27).jpg,3,3,0.35798085
+alzheimer/Combined Dataset/test/Very Mild Impairment/10 (44).jpg,3,3,0.39699656
+alzheimer/Combined Dataset/test/Very Mild Impairment/10 (48).jpg,3,3,0.38192454
+alzheimer/Combined Dataset/test/Very Mild Impairment/10 (49).jpg,3,3,0.38158628
+alzheimer/Combined Dataset/test/Very Mild Impairment/10 (51).jpg,3,3,0.35527217
+alzheimer/Combined Dataset/test/Very Mild Impairment/10 (52).jpg,3,3,0.36066577
+alzheimer/Combined Dataset/test/Very Mild Impairment/10 (54).jpg,3,3,0.39088857
+alzheimer/Combined Dataset/test/Very Mild Impairment/11 (17).jpg,3,3,0.3892795
+alzheimer/Combined Dataset/test/Very Mild Impairment/11 (2).jpg,3,3,0.38091686
+alzheimer/Combined Dataset/test/Very Mild Impairment/11 (27).jpg,3,3,0.35133004
+alzheimer/Combined Dataset/test/Very Mild Impairment/11 (3).jpg,3,3,0.36291707
+alzheimer/Combined Dataset/test/Very Mild Impairment/11 (33).jpg,3,3,0.37954524
+alzheimer/Combined Dataset/test/Very Mild Impairment/11 (38).jpg,3,3,0.3918833
+alzheimer/Combined Dataset/test/Very Mild Impairment/11 (4).jpg,3,3,0.3739694
+alzheimer/Combined Dataset/test/Very Mild Impairment/11 (44).jpg,3,3,0.38997188
+alzheimer/Combined Dataset/test/Very Mild Impairment/11 (46).jpg,3,3,0.356079
+alzheimer/Combined Dataset/test/Very Mild Impairment/11 (51).jpg,3,3,0.35455447
+alzheimer/Combined Dataset/test/Very Mild Impairment/11 (52).jpg,3,3,0.35511655
+alzheimer/Combined Dataset/test/Very Mild Impairment/11 (59).jpg,3,3,0.36977285
+alzheimer/Combined Dataset/test/Very Mild Impairment/11 (65).jpg,3,3,0.3566953
+alzheimer/Combined Dataset/test/Very Mild Impairment/11 (69).jpg,3,3,0.38790077
+alzheimer/Combined Dataset/test/Very Mild Impairment/12 (13).jpg,3,3,0.3904288
+alzheimer/Combined Dataset/test/Very Mild Impairment/12 (15).jpg,3,3,0.37957078
+alzheimer/Combined Dataset/test/Very Mild Impairment/12 (22).jpg,3,3,0.3902144
+alzheimer/Combined Dataset/test/Very Mild Impairment/12 (23).jpg,3,3,0.38477057
+alzheimer/Combined Dataset/test/Very Mild Impairment/12 (27).jpg,3,3,0.36564597
+alzheimer/Combined Dataset/test/Very Mild Impairment/12 (31).jpg,3,3,0.36966565
+alzheimer/Combined Dataset/test/Very Mild Impairment/12 (36).jpg,3,3,0.36352935
+alzheimer/Combined Dataset/test/Very Mild Impairment/12 (47).jpg,3,3,0.3602502
+alzheimer/Combined Dataset/test/Very Mild Impairment/12 (54).jpg,3,3,0.37223566
+alzheimer/Combined Dataset/test/Very Mild Impairment/12 (60).jpg,3,3,0.36913106
+alzheimer/Combined Dataset/test/Very Mild Impairment/13 (10).jpg,3,3,0.37767628
+alzheimer/Combined Dataset/test/Very Mild Impairment/13 (12).jpg,3,3,0.3882069
+alzheimer/Combined Dataset/test/Very Mild Impairment/13 (14).jpg,3,3,0.37875965
+alzheimer/Combined Dataset/test/Very Mild Impairment/13 (27).jpg,3,3,0.37340733
+alzheimer/Combined Dataset/test/Very Mild Impairment/13 (39).jpg,3,3,0.37470627
+alzheimer/Combined Dataset/test/Very Mild Impairment/13 (45).jpg,3,3,0.40334773
+alzheimer/Combined Dataset/test/Very Mild Impairment/13 (5).jpg,3,3,0.38168165
+alzheimer/Combined Dataset/test/Very Mild Impairment/13 (56).jpg,3,3,0.37559035
+alzheimer/Combined Dataset/test/Very Mild Impairment/13 (58).jpg,3,3,0.3697695
+alzheimer/Combined Dataset/test/Very Mild Impairment/13 (59).jpg,3,3,0.377801
+alzheimer/Combined Dataset/test/Very Mild Impairment/13 (6).jpg,3,3,0.3927125
+alzheimer/Combined Dataset/test/Very Mild Impairment/13 (63).jpg,3,3,0.3763469
+alzheimer/Combined Dataset/test/Very Mild Impairment/13 (70).jpg,3,3,0.36966875
+alzheimer/Combined Dataset/test/Very Mild Impairment/13 (8).jpg,3,3,0.37774605
+alzheimer/Combined Dataset/test/Very Mild Impairment/14 (10).jpg,3,3,0.39167574
+alzheimer/Combined Dataset/test/Very Mild Impairment/14 (14).jpg,3,3,0.38152242
+alzheimer/Combined Dataset/test/Very Mild Impairment/14 (22).jpg,3,3,0.38802364
+alzheimer/Combined Dataset/test/Very Mild Impairment/14 (3).jpg,3,3,0.36886635
+alzheimer/Combined Dataset/test/Very Mild Impairment/14 (38).jpg,3,3,0.3891424
+alzheimer/Combined Dataset/test/Very Mild Impairment/14 (40).jpg,3,3,0.3766716
+alzheimer/Combined Dataset/test/Very Mild Impairment/14 (41).jpg,3,3,0.39011875
+alzheimer/Combined Dataset/test/Very Mild Impairment/14 (53).jpg,3,3,0.39663568
+alzheimer/Combined Dataset/test/Very Mild Impairment/14 (59).jpg,3,3,0.3728766
+alzheimer/Combined Dataset/test/Very Mild Impairment/14 (60).jpg,3,3,0.37993473
+alzheimer/Combined Dataset/test/Very Mild Impairment/14 (62).jpg,3,3,0.37866908
+alzheimer/Combined Dataset/test/Very Mild Impairment/14 (69).jpg,3,3,0.3794207
+alzheimer/Combined Dataset/test/Very Mild Impairment/14 (70).jpg,3,3,0.3763294
+alzheimer/Combined Dataset/test/Very Mild Impairment/14 (9).jpg,3,3,0.37585807
+alzheimer/Combined Dataset/test/Very Mild Impairment/15 (10).jpg,3,3,0.38745064
+alzheimer/Combined Dataset/test/Very Mild Impairment/15 (17).jpg,3,3,0.38301617
+alzheimer/Combined Dataset/test/Very Mild Impairment/15 (18).jpg,3,3,0.38069955
+alzheimer/Combined Dataset/test/Very Mild Impairment/15 (20).jpg,3,3,0.38281086
+alzheimer/Combined Dataset/test/Very Mild Impairment/15 (31).jpg,3,3,0.38397306
+alzheimer/Combined Dataset/test/Very Mild Impairment/15 (35).jpg,3,3,0.37111145
+alzheimer/Combined Dataset/test/Very Mild Impairment/15 (51).jpg,3,3,0.3744962
+alzheimer/Combined Dataset/test/Very Mild Impairment/15 (52).jpg,3,3,0.3801857
+alzheimer/Combined Dataset/test/Very Mild Impairment/15 (53).jpg,3,3,0.39659715
+alzheimer/Combined Dataset/test/Very Mild Impairment/15 (56).jpg,3,3,0.3798803
+alzheimer/Combined Dataset/test/Very Mild Impairment/15 (70).jpg,3,3,0.38708988
+alzheimer/Combined Dataset/test/Very Mild Impairment/16 (15).jpg,3,3,0.37524512
+alzheimer/Combined Dataset/test/Very Mild Impairment/16 (24).jpg,3,3,0.39519805
+alzheimer/Combined Dataset/test/Very Mild Impairment/16 (28).jpg,3,3,0.39047575
+alzheimer/Combined Dataset/test/Very Mild Impairment/16 (29).jpg,3,3,0.37905592
+alzheimer/Combined Dataset/test/Very Mild Impairment/16 (3).jpg,3,3,0.35518497
+alzheimer/Combined Dataset/test/Very Mild Impairment/16 (4).jpg,3,3,0.3662793
+alzheimer/Combined Dataset/test/Very Mild Impairment/16 (50).jpg,3,3,0.35924095
+alzheimer/Combined Dataset/test/Very Mild Impairment/16 (59).jpg,3,3,0.38638574
+alzheimer/Combined Dataset/test/Very Mild Impairment/16 (61).jpg,3,3,0.3614526
+alzheimer/Combined Dataset/test/Very Mild Impairment/16 (62).jpg,3,3,0.36303058
+alzheimer/Combined Dataset/test/Very Mild Impairment/16 (63).jpg,3,3,0.3838188
+alzheimer/Combined Dataset/test/Very Mild Impairment/16 (65).jpg,3,3,0.36949337
+alzheimer/Combined Dataset/test/Very Mild Impairment/16 (70).jpg,3,3,0.3879378
+alzheimer/Combined Dataset/test/Very Mild Impairment/17 (16).jpg,3,3,0.3593007
+alzheimer/Combined Dataset/test/Very Mild Impairment/17 (18).jpg,3,3,0.37941554
+alzheimer/Combined Dataset/test/Very Mild Impairment/17 (22).jpg,3,3,0.37318787
+alzheimer/Combined Dataset/test/Very Mild Impairment/17 (3).jpg,3,3,0.37108052
+alzheimer/Combined Dataset/test/Very Mild Impairment/17 (45).jpg,3,3,0.39419666
+alzheimer/Combined Dataset/test/Very Mild Impairment/17 (47).jpg,3,3,0.34827477
+alzheimer/Combined Dataset/test/Very Mild Impairment/17 (49).jpg,3,3,0.38334203
+alzheimer/Combined Dataset/test/Very Mild Impairment/17 (65).jpg,3,3,0.37033236
+alzheimer/Combined Dataset/test/Very Mild Impairment/17 (66).jpg,3,3,0.39059675
+alzheimer/Combined Dataset/test/Very Mild Impairment/17 (68).jpg,3,3,0.36135522
+alzheimer/Combined Dataset/test/Very Mild Impairment/17 (69).jpg,3,3,0.36504513
+alzheimer/Combined Dataset/test/Very Mild Impairment/17 (7).jpg,3,3,0.36621854
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (14).jpg,3,3,0.36410242
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (16).jpg,3,3,0.36197048
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (20).jpg,3,3,0.39430198
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (25).jpg,3,3,0.35514513
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (28).jpg,3,3,0.37880418
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (30).jpg,3,3,0.38551837
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (36).jpg,3,3,0.39507356
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (4).jpg,3,3,0.3826382
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (41).jpg,3,3,0.39041498
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (43).jpg,3,3,0.3607711
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (44).jpg,3,3,0.38503218
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (45).jpg,3,3,0.37483707
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (55).jpg,3,3,0.3821428
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (61).jpg,3,2,0.38345793
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (63).jpg,3,3,0.38914615
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (66).jpg,3,3,0.38623226
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (7).jpg,3,3,0.34828857
+alzheimer/Combined Dataset/test/Very Mild Impairment/18 (70).jpg,3,3,0.38149542
+alzheimer/Combined Dataset/test/Very Mild Impairment/19 (13).jpg,3,3,0.3806881
+alzheimer/Combined Dataset/test/Very Mild Impairment/19 (17).jpg,3,3,0.36804378
+alzheimer/Combined Dataset/test/Very Mild Impairment/19 (21).jpg,3,3,0.34996274
+alzheimer/Combined Dataset/test/Very Mild Impairment/19 (24).jpg,3,3,0.4041069
+alzheimer/Combined Dataset/test/Very Mild Impairment/19 (28).jpg,3,3,0.37403378
+alzheimer/Combined Dataset/test/Very Mild Impairment/19 (32).jpg,3,3,0.35946867
+alzheimer/Combined Dataset/test/Very Mild Impairment/19 (40).jpg,3,3,0.3964414
+alzheimer/Combined Dataset/test/Very Mild Impairment/19 (41).jpg,3,3,0.3904681
+alzheimer/Combined Dataset/test/Very Mild Impairment/19 (52).jpg,3,3,0.37980184
+alzheimer/Combined Dataset/test/Very Mild Impairment/19 (6).jpg,3,2,0.40786454
+alzheimer/Combined Dataset/test/Very Mild Impairment/19 (61).jpg,3,2,0.36390787
+alzheimer/Combined Dataset/test/Very Mild Impairment/19 (7).jpg,3,3,0.34712082
+alzheimer/Combined Dataset/test/Very Mild Impairment/2 (15).jpg,3,3,0.35901734
+alzheimer/Combined Dataset/test/Very Mild Impairment/2 (16).jpg,3,3,0.35778317
+alzheimer/Combined Dataset/test/Very Mild Impairment/2 (17).jpg,3,3,0.39457572
+alzheimer/Combined Dataset/test/Very Mild Impairment/2 (19).jpg,3,3,0.36439428
+alzheimer/Combined Dataset/test/Very Mild Impairment/2 (23).jpg,3,3,0.35856333
+alzheimer/Combined Dataset/test/Very Mild Impairment/2 (24).jpg,3,3,0.38152462
+alzheimer/Combined Dataset/test/Very Mild Impairment/2 (3).jpg,3,3,0.38030824
+alzheimer/Combined Dataset/test/Very Mild Impairment/2 (31).jpg,3,3,0.35743558
+alzheimer/Combined Dataset/test/Very Mild Impairment/2 (34).jpg,3,3,0.39060667
+alzheimer/Combined Dataset/test/Very Mild Impairment/2 (36).jpg,3,3,0.36475718
+alzheimer/Combined Dataset/test/Very Mild Impairment/2 (54).jpg,3,3,0.38156518
+alzheimer/Combined Dataset/test/Very Mild Impairment/2 (58).jpg,3,3,0.36947072
+alzheimer/Combined Dataset/test/Very Mild Impairment/2 (59).jpg,3,3,0.34383175
+alzheimer/Combined Dataset/test/Very Mild Impairment/2 (64).jpg,3,2,0.38127595
+alzheimer/Combined Dataset/test/Very Mild Impairment/2 (66).jpg,3,3,0.3670603
+alzheimer/Combined Dataset/test/Very Mild Impairment/2.jpg,3,3,0.38458142
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (14).jpg,3,3,0.35276538
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (15).jpg,3,3,0.3778657
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (19).jpg,3,3,0.35317153
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (22).jpg,3,3,0.36969882
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (27).jpg,3,3,0.3603134
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (30).jpg,3,3,0.38561666
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (32).jpg,3,3,0.36404327
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (4).jpg,3,3,0.3921542
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (44).jpg,3,3,0.38584074
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (45).jpg,3,3,0.37353748
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (49).jpg,3,3,0.3731815
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (5).jpg,3,3,0.3695969
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (51).jpg,3,3,0.3674554
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (55).jpg,3,3,0.37312678
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (56).jpg,3,3,0.3776049
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (6).jpg,3,2,0.40102658
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (63).jpg,3,3,0.36682433
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (65).jpg,3,3,0.36582473
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (67).jpg,3,3,0.38342035
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (69).jpg,3,3,0.3806643
+alzheimer/Combined Dataset/test/Very Mild Impairment/20 (8).jpg,3,3,0.38249156
+alzheimer/Combined Dataset/test/Very Mild Impairment/21 (10).jpg,3,3,0.37976083
+alzheimer/Combined Dataset/test/Very Mild Impairment/21 (18).jpg,3,3,0.38325185
+alzheimer/Combined Dataset/test/Very Mild Impairment/21 (20).jpg,3,3,0.35854846
+alzheimer/Combined Dataset/test/Very Mild Impairment/21 (42).jpg,3,3,0.35607252
+alzheimer/Combined Dataset/test/Very Mild Impairment/21 (43).jpg,3,3,0.3735953
+alzheimer/Combined Dataset/test/Very Mild Impairment/21 (54).jpg,3,3,0.3686838
+alzheimer/Combined Dataset/test/Very Mild Impairment/21 (66).jpg,3,3,0.38068056
+alzheimer/Combined Dataset/test/Very Mild Impairment/21 (69).jpg,3,3,0.38111722
+alzheimer/Combined Dataset/test/Very Mild Impairment/22 (16).jpg,3,3,0.34037524
+alzheimer/Combined Dataset/test/Very Mild Impairment/22 (17).jpg,3,3,0.3783866
+alzheimer/Combined Dataset/test/Very Mild Impairment/22 (21).jpg,3,3,0.34992063
+alzheimer/Combined Dataset/test/Very Mild Impairment/22 (31).jpg,3,3,0.37229484
+alzheimer/Combined Dataset/test/Very Mild Impairment/22 (34).jpg,3,3,0.3987012
+alzheimer/Combined Dataset/test/Very Mild Impairment/22 (37).jpg,3,3,0.37718785
+alzheimer/Combined Dataset/test/Very Mild Impairment/22 (4).jpg,3,3,0.379791
+alzheimer/Combined Dataset/test/Very Mild Impairment/22 (46).jpg,3,3,0.3793001
+alzheimer/Combined Dataset/test/Very Mild Impairment/22 (50).jpg,3,3,0.348268
+alzheimer/Combined Dataset/test/Very Mild Impairment/22 (55).jpg,3,3,0.3705308
+alzheimer/Combined Dataset/test/Very Mild Impairment/22.jpg,3,3,0.3736202
+alzheimer/Combined Dataset/test/Very Mild Impairment/23 (10).jpg,3,3,0.39106828
+alzheimer/Combined Dataset/test/Very Mild Impairment/23 (11).jpg,3,3,0.3808924
+alzheimer/Combined Dataset/test/Very Mild Impairment/23 (18).jpg,3,3,0.36255816
+alzheimer/Combined Dataset/test/Very Mild Impairment/23 (19).jpg,3,3,0.36154822
+alzheimer/Combined Dataset/test/Very Mild Impairment/23 (3).jpg,3,3,0.3851257
+alzheimer/Combined Dataset/test/Very Mild Impairment/23 (30).jpg,3,3,0.36238953
+alzheimer/Combined Dataset/test/Very Mild Impairment/23 (40).jpg,3,3,0.3692407
+alzheimer/Combined Dataset/test/Very Mild Impairment/23 (41).jpg,3,3,0.3915065
+alzheimer/Combined Dataset/test/Very Mild Impairment/23 (57).jpg,3,3,0.37078124
+alzheimer/Combined Dataset/test/Very Mild Impairment/23 (6).jpg,3,3,0.3799633
+alzheimer/Combined Dataset/test/Very Mild Impairment/23 (64).jpg,3,3,0.37919766
+alzheimer/Combined Dataset/test/Very Mild Impairment/23 (67).jpg,3,3,0.37674487
+alzheimer/Combined Dataset/test/Very Mild Impairment/23 (69).jpg,3,3,0.37959376
+alzheimer/Combined Dataset/test/Very Mild Impairment/23 (8).jpg,3,3,0.37944996
+alzheimer/Combined Dataset/test/Very Mild Impairment/24 (13).jpg,3,3,0.3873045
+alzheimer/Combined Dataset/test/Very Mild Impairment/24 (14).jpg,3,3,0.36609912
+alzheimer/Combined Dataset/test/Very Mild Impairment/24 (16).jpg,3,3,0.36415663
+alzheimer/Combined Dataset/test/Very Mild Impairment/24 (17).jpg,3,3,0.3646788
+alzheimer/Combined Dataset/test/Very Mild Impairment/24 (18).jpg,3,3,0.3735884
+alzheimer/Combined Dataset/test/Very Mild Impairment/24 (19).jpg,3,3,0.3515722
+alzheimer/Combined Dataset/test/Very Mild Impairment/24 (26).jpg,3,3,0.36901754
+alzheimer/Combined Dataset/test/Very Mild Impairment/24 (30).jpg,3,3,0.37777936
+alzheimer/Combined Dataset/test/Very Mild Impairment/24 (35).jpg,3,3,0.3731153
+alzheimer/Combined Dataset/test/Very Mild Impairment/24 (40).jpg,3,3,0.37064946
+alzheimer/Combined Dataset/test/Very Mild Impairment/24 (44).jpg,3,3,0.39326647
+alzheimer/Combined Dataset/test/Very Mild Impairment/24 (51).jpg,3,3,0.37613872
+alzheimer/Combined Dataset/test/Very Mild Impairment/24 (68).jpg,3,3,0.35066605
+alzheimer/Combined Dataset/test/Very Mild Impairment/24 (7).jpg,3,3,0.37162727
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (11).jpg,3,3,0.3729396
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (14).jpg,3,3,0.3666364
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (18).jpg,3,3,0.36339137
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (20).jpg,3,3,0.37725803
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (27).jpg,3,3,0.37823647
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (28).jpg,3,2,0.39710593
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (29).jpg,3,3,0.37624878
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (37).jpg,3,3,0.37133163
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (4).jpg,3,3,0.3700705
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (41).jpg,3,3,0.37233198
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (43).jpg,3,3,0.36346465
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (44).jpg,3,3,0.3944102
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (45).jpg,3,3,0.36688414
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (47).jpg,3,3,0.3663571
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (48).jpg,3,3,0.38095462
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (50).jpg,3,3,0.36245236
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (57).jpg,3,3,0.36890644
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (58).jpg,3,3,0.3519047
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (59).jpg,3,3,0.38825178
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (66).jpg,3,3,0.39562878
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (69).jpg,3,3,0.3894844
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (7).jpg,3,3,0.37328008
+alzheimer/Combined Dataset/test/Very Mild Impairment/25 (70).jpg,3,3,0.37704903
+alzheimer/Combined Dataset/test/Very Mild Impairment/26 (13).jpg,3,3,0.38162744
+alzheimer/Combined Dataset/test/Very Mild Impairment/26 (14).jpg,3,3,0.36187312
+alzheimer/Combined Dataset/test/Very Mild Impairment/26 (2).jpg,3,3,0.3834167
+alzheimer/Combined Dataset/test/Very Mild Impairment/26 (24).jpg,3,3,0.37577695
+alzheimer/Combined Dataset/test/Very Mild Impairment/26 (28).jpg,3,3,0.3660666
+alzheimer/Combined Dataset/test/Very Mild Impairment/26 (34).jpg,3,3,0.36835408
+alzheimer/Combined Dataset/test/Very Mild Impairment/26 (44).jpg,3,3,0.36771604
+alzheimer/Combined Dataset/test/Very Mild Impairment/26 (47).jpg,3,2,0.37277767
+alzheimer/Combined Dataset/test/Very Mild Impairment/26 (59).jpg,3,3,0.39149728
+alzheimer/Combined Dataset/test/Very Mild Impairment/26 (64).jpg,3,3,0.38745764
+alzheimer/Combined Dataset/test/Very Mild Impairment/26 (66).jpg,3,3,0.35298398
+alzheimer/Combined Dataset/test/Very Mild Impairment/26 (67).jpg,3,3,0.36414766
+alzheimer/Combined Dataset/test/Very Mild Impairment/27 (10).jpg,3,3,0.37686452
+alzheimer/Combined Dataset/test/Very Mild Impairment/27 (13).jpg,3,3,0.38582915
+alzheimer/Combined Dataset/test/Very Mild Impairment/27 (15).jpg,3,3,0.37413064
+alzheimer/Combined Dataset/test/Very Mild Impairment/27 (21).jpg,3,3,0.36831674
+alzheimer/Combined Dataset/test/Very Mild Impairment/27 (23).jpg,3,3,0.37176996
+alzheimer/Combined Dataset/test/Very Mild Impairment/27 (27).jpg,3,3,0.39253986
+alzheimer/Combined Dataset/test/Very Mild Impairment/27 (3).jpg,3,3,0.36434528
+alzheimer/Combined Dataset/test/Very Mild Impairment/27 (31).jpg,3,3,0.3702557
+alzheimer/Combined Dataset/test/Very Mild Impairment/27 (36).jpg,3,3,0.38498658
+alzheimer/Combined Dataset/test/Very Mild Impairment/27 (39).jpg,3,3,0.36600217
+alzheimer/Combined Dataset/test/Very Mild Impairment/27 (47).jpg,3,2,0.36351573
+alzheimer/Combined Dataset/test/Very Mild Impairment/27 (52).jpg,3,3,0.37121972
+alzheimer/Combined Dataset/test/Very Mild Impairment/27 (62).jpg,3,3,0.37489864
+alzheimer/Combined Dataset/test/Very Mild Impairment/27 (64).jpg,3,3,0.3813306
+alzheimer/Combined Dataset/test/Very Mild Impairment/28 (25).jpg,3,3,0.3601673
+alzheimer/Combined Dataset/test/Very Mild Impairment/28 (26).jpg,3,3,0.35495284
+alzheimer/Combined Dataset/test/Very Mild Impairment/28 (32).jpg,3,3,0.38057578
+alzheimer/Combined Dataset/test/Very Mild Impairment/28 (46).jpg,3,3,0.37451702
+alzheimer/Combined Dataset/test/Very Mild Impairment/28 (51).jpg,3,3,0.35727993
+alzheimer/Combined Dataset/test/Very Mild Impairment/28 (60).jpg,3,3,0.36409253
+alzheimer/Combined Dataset/test/Very Mild Impairment/28 (63).jpg,3,3,0.367141
+alzheimer/Combined Dataset/test/Very Mild Impairment/28 (64).jpg,3,3,0.3760208
+alzheimer/Combined Dataset/test/Very Mild Impairment/28 (69).jpg,3,3,0.3658751
+alzheimer/Combined Dataset/test/Very Mild Impairment/28 (9).jpg,3,3,0.36100376
+alzheimer/Combined Dataset/test/Very Mild Impairment/29 (20).jpg,3,3,0.37811342
+alzheimer/Combined Dataset/test/Very Mild Impairment/29 (22).jpg,3,3,0.37410855
+alzheimer/Combined Dataset/test/Very Mild Impairment/29 (25).jpg,3,3,0.35650167
+alzheimer/Combined Dataset/test/Very Mild Impairment/29 (37).jpg,3,3,0.3563932
+alzheimer/Combined Dataset/test/Very Mild Impairment/29 (53).jpg,3,3,0.36820453
+alzheimer/Combined Dataset/test/Very Mild Impairment/29 (61).jpg,3,3,0.35705557
+alzheimer/Combined Dataset/test/Very Mild Impairment/29 (63).jpg,3,3,0.3631744
+alzheimer/Combined Dataset/test/Very Mild Impairment/29 (64).jpg,3,3,0.37632963
+alzheimer/Combined Dataset/test/Very Mild Impairment/29 (69).jpg,3,3,0.37198567
+alzheimer/Combined Dataset/test/Very Mild Impairment/29 (8).jpg,3,3,0.3796459
+alzheimer/Combined Dataset/test/Very Mild Impairment/29 (9).jpg,3,3,0.37163442
+alzheimer/Combined Dataset/test/Very Mild Impairment/3 (13).jpg,3,3,0.3945562
+alzheimer/Combined Dataset/test/Very Mild Impairment/3 (16).jpg,3,3,0.36343274
+alzheimer/Combined Dataset/test/Very Mild Impairment/3 (31).jpg,3,3,0.33524734
+alzheimer/Combined Dataset/test/Very Mild Impairment/3 (33).jpg,3,3,0.37447068
+alzheimer/Combined Dataset/test/Very Mild Impairment/3 (36).jpg,3,3,0.3384918
+alzheimer/Combined Dataset/test/Very Mild Impairment/3 (40).jpg,3,3,0.3444874
+alzheimer/Combined Dataset/test/Very Mild Impairment/3 (47).jpg,3,3,0.39212027
+alzheimer/Combined Dataset/test/Very Mild Impairment/3 (49).jpg,3,3,0.34531417
+alzheimer/Combined Dataset/test/Very Mild Impairment/3 (51).jpg,3,3,0.35862055
+alzheimer/Combined Dataset/test/Very Mild Impairment/3 (58).jpg,3,3,0.3676996
+alzheimer/Combined Dataset/test/Very Mild Impairment/3 (59).jpg,3,3,0.36725345
+alzheimer/Combined Dataset/test/Very Mild Impairment/3 (64).jpg,3,2,0.38933337
+alzheimer/Combined Dataset/test/Very Mild Impairment/3 (66).jpg,3,3,0.34279305
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (10).jpg,3,3,0.3709846
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (11).jpg,3,3,0.36833572
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (12).jpg,3,3,0.3766067
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (13).jpg,3,3,0.37982816
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (14).jpg,3,3,0.36789072
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (22).jpg,3,3,0.38004032
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (23).jpg,3,3,0.37597826
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (26).jpg,3,3,0.35900882
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (27).jpg,3,3,0.39378637
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (37).jpg,3,3,0.3526732
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (39).jpg,3,3,0.37683588
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (43).jpg,3,3,0.37335217
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (45).jpg,3,3,0.38299653
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (47).jpg,3,3,0.3607137
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (51).jpg,3,3,0.36343196
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (56).jpg,3,3,0.3734439
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (60).jpg,3,3,0.3674642
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (62).jpg,3,3,0.37578914
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (69).jpg,3,3,0.36844927
+alzheimer/Combined Dataset/test/Very Mild Impairment/30 (7).jpg,3,3,0.37482253
+alzheimer/Combined Dataset/test/Very Mild Impairment/31 (12).jpg,3,3,0.3791659
+alzheimer/Combined Dataset/test/Very Mild Impairment/31 (27).jpg,3,3,0.37308693
+alzheimer/Combined Dataset/test/Very Mild Impairment/31 (35).jpg,3,3,0.3599233
+alzheimer/Combined Dataset/test/Very Mild Impairment/31 (4).jpg,3,3,0.3752443
+alzheimer/Combined Dataset/test/Very Mild Impairment/31 (45).jpg,3,3,0.3845088
+alzheimer/Combined Dataset/test/Very Mild Impairment/31 (52).jpg,3,3,0.35454485
+alzheimer/Combined Dataset/test/Very Mild Impairment/31 (56).jpg,3,3,0.3554787
+alzheimer/Combined Dataset/test/Very Mild Impairment/31 (70).jpg,3,3,0.35433182
+alzheimer/Combined Dataset/test/Very Mild Impairment/32 (10).jpg,3,3,0.37360334
+alzheimer/Combined Dataset/test/Very Mild Impairment/32 (13).jpg,3,3,0.37144166
+alzheimer/Combined Dataset/test/Very Mild Impairment/32 (18).jpg,3,3,0.36598626
+alzheimer/Combined Dataset/test/Very Mild Impairment/32 (20).jpg,3,3,0.37638
+alzheimer/Combined Dataset/test/Very Mild Impairment/32 (27).jpg,3,3,0.37811482
+alzheimer/Combined Dataset/test/Very Mild Impairment/32 (28).jpg,3,3,0.37110955
+alzheimer/Combined Dataset/test/Very Mild Impairment/32 (31).jpg,3,3,0.37470272
+alzheimer/Combined Dataset/test/Very Mild Impairment/32 (34).jpg,3,3,0.35163102
+alzheimer/Combined Dataset/test/Very Mild Impairment/32 (36).jpg,3,3,0.36642697
+alzheimer/Combined Dataset/test/Very Mild Impairment/32 (38).jpg,3,3,0.34770435
+alzheimer/Combined Dataset/test/Very Mild Impairment/32 (49).jpg,3,3,0.3735508
+alzheimer/Combined Dataset/test/Very Mild Impairment/32 (52).jpg,3,3,0.35653624
+alzheimer/Combined Dataset/test/Very Mild Impairment/32 (56).jpg,3,3,0.34910682
+alzheimer/Combined Dataset/test/Very Mild Impairment/32 (60).jpg,3,3,0.36619693
+alzheimer/Combined Dataset/test/Very Mild Impairment/32 (64).jpg,3,3,0.36971143
+alzheimer/Combined Dataset/test/Very Mild Impairment/32 (69).jpg,3,2,0.370824
+alzheimer/Combined Dataset/test/Very Mild Impairment/32 (9).jpg,3,3,0.34890845
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (15).jpg,3,3,0.35947353
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (16).jpg,3,3,0.37882107
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (17).jpg,3,3,0.37288988
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (21).jpg,3,3,0.38389757
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (22).jpg,3,3,0.3752926
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (25).jpg,3,3,0.36061847
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (3).jpg,3,3,0.3773345
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (31).jpg,3,3,0.34343427
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (39).jpg,3,3,0.37561166
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (41).jpg,3,3,0.3702546
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (44).jpg,3,3,0.35906336
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (48).jpg,3,3,0.36251262
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (58).jpg,3,3,0.35889488
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (6).jpg,3,3,0.38062617
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (66).jpg,3,3,0.36085284
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (68).jpg,3,3,0.3584034
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (8).jpg,3,3,0.39308354
+alzheimer/Combined Dataset/test/Very Mild Impairment/4 (9).jpg,3,3,0.34554556
+alzheimer/Combined Dataset/test/Very Mild Impairment/5 (12).jpg,3,3,0.37129858
+alzheimer/Combined Dataset/test/Very Mild Impairment/5 (25).jpg,3,3,0.3793022
+alzheimer/Combined Dataset/test/Very Mild Impairment/5 (28).jpg,3,3,0.38911626
+alzheimer/Combined Dataset/test/Very Mild Impairment/5 (29).jpg,3,3,0.3622205
+alzheimer/Combined Dataset/test/Very Mild Impairment/5 (32).jpg,3,3,0.38627702
+alzheimer/Combined Dataset/test/Very Mild Impairment/5 (44).jpg,3,3,0.3627468
+alzheimer/Combined Dataset/test/Very Mild Impairment/5 (49).jpg,3,3,0.35664633
+alzheimer/Combined Dataset/test/Very Mild Impairment/5 (54).jpg,3,3,0.38223842
+alzheimer/Combined Dataset/test/Very Mild Impairment/5 (64).jpg,3,3,0.3821601
+alzheimer/Combined Dataset/test/Very Mild Impairment/5 (67).jpg,3,3,0.3791433
+alzheimer/Combined Dataset/test/Very Mild Impairment/5 (9).jpg,3,3,0.3435797
+alzheimer/Combined Dataset/test/Very Mild Impairment/6 (3).jpg,3,3,0.37731427
+alzheimer/Combined Dataset/test/Very Mild Impairment/6 (30).jpg,3,3,0.37400603
+alzheimer/Combined Dataset/test/Very Mild Impairment/6 (40).jpg,3,3,0.37586775
+alzheimer/Combined Dataset/test/Very Mild Impairment/6 (46).jpg,3,3,0.38139048
+alzheimer/Combined Dataset/test/Very Mild Impairment/6 (53).jpg,3,3,0.3856098
+alzheimer/Combined Dataset/test/Very Mild Impairment/6 (54).jpg,3,3,0.39351425
+alzheimer/Combined Dataset/test/Very Mild Impairment/6 (58).jpg,3,3,0.378288
+alzheimer/Combined Dataset/test/Very Mild Impairment/6 (59).jpg,3,3,0.35361966
+alzheimer/Combined Dataset/test/Very Mild Impairment/6 (60).jpg,3,3,0.3540804
+alzheimer/Combined Dataset/test/Very Mild Impairment/6 (61).jpg,3,3,0.36557925
+alzheimer/Combined Dataset/test/Very Mild Impairment/6 (63).jpg,3,3,0.35793242
+alzheimer/Combined Dataset/test/Very Mild Impairment/6 (65).jpg,3,3,0.38532752
+alzheimer/Combined Dataset/test/Very Mild Impairment/6 (69).jpg,3,3,0.395072
+alzheimer/Combined Dataset/test/Very Mild Impairment/6 (9).jpg,3,3,0.3421682
+alzheimer/Combined Dataset/test/Very Mild Impairment/7 (11).jpg,3,3,0.38049737
+alzheimer/Combined Dataset/test/Very Mild Impairment/7 (14).jpg,3,3,0.37545976
+alzheimer/Combined Dataset/test/Very Mild Impairment/7 (15).jpg,3,3,0.38415107
+alzheimer/Combined Dataset/test/Very Mild Impairment/7 (19).jpg,3,3,0.37427765
+alzheimer/Combined Dataset/test/Very Mild Impairment/7 (22).jpg,3,3,0.3683692
+alzheimer/Combined Dataset/test/Very Mild Impairment/7 (23).jpg,3,3,0.3734452
+alzheimer/Combined Dataset/test/Very Mild Impairment/7 (29).jpg,3,3,0.38096914
+alzheimer/Combined Dataset/test/Very Mild Impairment/7 (3).jpg,3,3,0.37944427
+alzheimer/Combined Dataset/test/Very Mild Impairment/7 (31).jpg,3,3,0.33861032
+alzheimer/Combined Dataset/test/Very Mild Impairment/7 (32).jpg,3,3,0.38689795
+alzheimer/Combined Dataset/test/Very Mild Impairment/7 (39).jpg,3,3,0.39630306
+alzheimer/Combined Dataset/test/Very Mild Impairment/7 (47).jpg,3,3,0.3668453
+alzheimer/Combined Dataset/test/Very Mild Impairment/7 (52).jpg,3,3,0.3786807
+alzheimer/Combined Dataset/test/Very Mild Impairment/7 (60).jpg,3,3,0.35507995
+alzheimer/Combined Dataset/test/Very Mild Impairment/7 (7).jpg,3,3,0.38634259
+alzheimer/Combined Dataset/test/Very Mild Impairment/8 (14).jpg,3,3,0.36216992
+alzheimer/Combined Dataset/test/Very Mild Impairment/8 (16).jpg,3,3,0.38568395
+alzheimer/Combined Dataset/test/Very Mild Impairment/8 (18).jpg,3,3,0.386348
+alzheimer/Combined Dataset/test/Very Mild Impairment/8 (19).jpg,3,3,0.35751638
+alzheimer/Combined Dataset/test/Very Mild Impairment/8 (2).jpg,3,3,0.38921472
+alzheimer/Combined Dataset/test/Very Mild Impairment/8 (24).jpg,3,3,0.40163803
+alzheimer/Combined Dataset/test/Very Mild Impairment/8 (26).jpg,3,3,0.3832231
+alzheimer/Combined Dataset/test/Very Mild Impairment/8 (28).jpg,3,3,0.3849162
+alzheimer/Combined Dataset/test/Very Mild Impairment/8 (3).jpg,3,3,0.38258806
+alzheimer/Combined Dataset/test/Very Mild Impairment/8 (40).jpg,3,3,0.37403497
+alzheimer/Combined Dataset/test/Very Mild Impairment/8 (55).jpg,3,3,0.38430074
+alzheimer/Combined Dataset/test/Very Mild Impairment/8 (57).jpg,3,3,0.38368514
+alzheimer/Combined Dataset/test/Very Mild Impairment/8 (59).jpg,3,3,0.3662272
+alzheimer/Combined Dataset/test/Very Mild Impairment/8 (63).jpg,3,3,0.37779105
+alzheimer/Combined Dataset/test/Very Mild Impairment/8 (68).jpg,3,3,0.37230673
+alzheimer/Combined Dataset/test/Very Mild Impairment/8 (69).jpg,3,2,0.42932534
+alzheimer/Combined Dataset/test/Very Mild Impairment/8.jpg,3,3,0.3590833
+alzheimer/Combined Dataset/test/Very Mild Impairment/9 (15).jpg,3,3,0.3931826
+alzheimer/Combined Dataset/test/Very Mild Impairment/9 (17).jpg,3,3,0.37524664
+alzheimer/Combined Dataset/test/Very Mild Impairment/9 (22).jpg,3,3,0.3744091
+alzheimer/Combined Dataset/test/Very Mild Impairment/9 (23).jpg,3,3,0.3731326
+alzheimer/Combined Dataset/test/Very Mild Impairment/9 (25).jpg,3,3,0.39029905
+alzheimer/Combined Dataset/test/Very Mild Impairment/9 (30).jpg,3,3,0.3950881
+alzheimer/Combined Dataset/test/Very Mild Impairment/9 (37).jpg,3,3,0.372983
+alzheimer/Combined Dataset/test/Very Mild Impairment/9 (41).jpg,3,3,0.38409096
+alzheimer/Combined Dataset/test/Very Mild Impairment/9 (45).jpg,3,3,0.38546342
+alzheimer/Combined Dataset/test/Very Mild Impairment/9 (52).jpg,3,3,0.37580818
+alzheimer/Combined Dataset/test/Very Mild Impairment/9 (57).jpg,3,3,0.3721181
+alzheimer/Combined Dataset/test/Very Mild Impairment/9 (59).jpg,3,3,0.36564472
+alzheimer/Combined Dataset/test/Very Mild Impairment/9 (62).jpg,3,3,0.3671961
+alzheimer/Combined Dataset/test/Very Mild Impairment/9 (68).jpg,3,3,0.39089525
+alzheimer/Combined Dataset/test/Very Mild Impairment/9 (69).jpg,3,2,0.40219367

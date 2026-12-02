@@ -1,0 +1,25 @@
+{
+  "task": "stroke_naive",
+  "classes": [
+    "normal",
+    "stroke"
+  ],
+  "files_read": 2501,
+  "unreadable": 0,
+  "folder_counts": {
+    "all/normal": 1551,
+    "all/stroke": 950
+  },
+  "removed_label_conflict": 0,
+  "removed_exact_duplicates": 0,
+  "removed_dev_copies_of_test_images": 0,
+  "test_source": "naive: random image-level 20%, no duplicate removal",
+  "group_rule": "none",
+  "n_groups": 2501,
+  "final_counts": {
+    "dev/normal": 1240,
+    "dev/stroke": 760,
+    "test/normal": 311,
+    "test/stroke": 190
+  }
+}

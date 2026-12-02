@@ -1,0 +1,10 @@
+kind,test,test_label,train,train_label,hash_distance
+"Tumor, removed copy",tumor/Testing/notumor/Te-no_324.jpg,notumor,tumor/Training/notumor/Tr-no_1061.jpg,notumor,0
+"Tumor, removed copy",tumor/Testing/meningioma/Te-me_126.jpg,meningioma,tumor/Training/meningioma/Tr-me_845.jpg,meningioma,0
+"Tumor, removed copy",tumor/Testing/notumor/Te-no_212.jpg,notumor,tumor/Training/notumor/Tr-no_429.jpg,notumor,0
+"Tumor, near copy kept",tumor/Testing/notumor/Te-no_10.jpg,notumor,tumor/Training/notumor/Tr-no_468.jpg,notumor,2
+"Tumor, near copy kept",tumor/Testing/notumor/Te-no_120.jpg,notumor,tumor/Training/notumor/Tr-no_791.jpg,notumor,4
+"Tumor, near copy kept",tumor/Testing/notumor/Te-no_108.jpg,notumor,tumor/Training/notumor/Tr-no_458.jpg,notumor,5
+"Alzheimer's, nearest",alzheimer/Combined Dataset/test/No Impairment/9 (93).jpg,no_impairment,alzheimer/Combined Dataset/train/No Impairment/NoImpairment (646).jpg,no_impairment,2
+"Alzheimer's, nearest",alzheimer/Combined Dataset/test/No Impairment/3 (60).jpg,no_impairment,alzheimer/Combined Dataset/train/No Impairment/NoImpairment (129).jpg,no_impairment,3
+"Alzheimer's, nearest",alzheimer/Combined Dataset/test/Very Mild Impairment/31 (35).jpg,very_mild_impairment,alzheimer/Combined Dataset/train/Very Mild Impairment/VeryMildImpairment (1764).jpg,very_mild_impairment,5
