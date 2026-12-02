@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code or the split files, please cite the paper and this archive."
+title: "Leakage-controlled benchmark for brain MRI and CT classification: code, split files and hashes"
+type: software
+version: "1.0.0"
+date-released: "2026-11-27"
+license: MIT
+authors:
+  - family-names: "DEVI"
+    given-names: "SULOCHANA"
+    affiliation: "School of Technology Management and Engineering, SVKM’s NMIMS Navi Mumbai Campus"
+    orcid: "https://orcid.org/0000-0002-4850-9653"
+- family-names: "DHAVALE"
+    given-names: "CHHAYA"
+    affiliation: "School of Technology Management and Engineering, SVKM’s NMIMS Navi Mumbai Campus"
+    orcid: "https://orcid.org/0000-0003-1325-554X"
+- family-names: "BISHNOI"
+    given-names: "ARNAV"
+    affiliation: "Tata Consultancy Services Limited, Mumbai, Maharashtra, India"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+- family-names: "RANI"
+    given-names: "SUMAN"
+    affiliation: "Department of Electronics and Communication Engineering, Galgotias University, Greater Noida, Uttar Pradesh, India"
+    orcid: "https://orcid.org/0009-0006-6840-7255"
+- family-names: "SINGH"
+    given-names: "JAIBIR"
+    affiliation: "Department of Computer Science and Engineering, Galgotias University, Greater Noida, Uttar Pradesh, India"
+    orcid: "https://orcid.org/0009-0006-4231-0834"
+
+keywords:
+  - data leakage
+  - brain MRI
+  - brain CT
+  - external validation
+  - state-space models
+
